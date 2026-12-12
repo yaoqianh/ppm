@@ -1,28 +1,29 @@
 {
- "updated_at": "2026-12-11 09:27 (UTC+8)",
- "as_of": "2026-12-10",
- "summary": "大盘均衡(4-5成)｜持仓9只｜高分(≥70)4只腾讯控股、巨人网络、游戏ETF国泰、紫金矿业｜多空交织, 控制节奏｜总市值约64.9万，第一大持仓腾讯控股占42%、前三占72%，持仓分散度偏低｜深套(≤-20%)：百度集团-W-31%｜结构 长线价值100% / 中线波段0%。",
+ "updated_at": "2026-12-12 09:26 (UTC+8)",
+ "as_of": "2026-12-11",
+ "summary": "大盘防守(3成以下)｜持仓9只｜高分(≥70)5只腾讯控股、巨人网络、游戏ETF国泰、紫金矿业、科创创业ETF易方达｜趋势/广度/量能共振走弱, 少动多看｜总市值约64.5万，第一大持仓腾讯控股占42%、前三占72%，持仓分散度偏低｜深套(≤-20%)：百度集团-W-32%｜结构 长线价值100% / 中线波段0%。",
  "portfolio": {
-  "total_mv": 648958.0,
+  "total_mv": 644910.0,
   "total_cost": 710938.0,
-  "total_pnl_amt": -61980.0,
-  "total_pnl_pct": -8.72,
-  "day_pnl": 8138.0,
+  "total_pnl_amt": -66028.0,
+  "total_pnl_pct": -9.29,
+  "day_pnl": -4048.0,
   "realized_pnl": -34032.0,
   "position_count": 9,
   "top1_weight": 41.7,
-  "top3_weight": 72.1,
+  "top3_weight": 72.0,
   "deep_loss": [
    {
     "name": "百度集团-W",
-    "pnl": -30.8
+    "pnl": -31.5
    }
   ],
   "high_score_names": [
    "腾讯控股",
    "巨人网络",
    "游戏ETF国泰",
-   "紫金矿业"
+   "紫金矿业",
+   "科创创业ETF易方达"
   ],
   "low_score_names": [],
   "style_split": [
@@ -30,8 +31,8 @@
     "key": "longterm",
     "name": "长线价值",
     "count": 9,
-    "mv": 648958.0,
-    "pnl_amt": -61980.0,
+    "mv": 644910.0,
+    "pnl_amt": -66028.0,
     "codes": [
      "腾讯控股",
      "百度集团-W",
@@ -58,21 +59,21 @@
   "currency": "CNY"
  },
  "timing": {
-  "total": 41.7,
+  "total": 37.9,
   "dims": [
    {
     "key": "trend",
     "name": "趋势",
     "max": 40,
-    "score": 16.0,
-    "detail": "多头1 · 震荡2 · 空头2(共5指数)"
+    "score": 12.0,
+    "detail": "多头1 · 震荡1 · 空头3(共5指数)"
    },
    {
     "key": "volume",
     "name": "量能",
     "max": 20,
     "score": 10,
-    "detail": "近5日量能/20日均量 = 0.96(略缩)"
+    "detail": "近5日量能/20日均量 = 0.98(略缩)"
    },
    {
     "key": "breadth",
@@ -92,20 +93,20 @@
     "key": "newhigh",
     "name": "新高动能",
     "max": 10,
-    "score": 0.9,
-    "detail": "池内 4/45 只处20日新高附近(9%)"
+    "score": 1.1,
+    "detail": "池内 5/45 只处20日新高附近(11%)"
    }
   ],
-  "position": "均衡(4-5成)",
-  "note": "多空交织, 控制节奏",
+  "position": "防守(3成以下)",
+  "note": "趋势/广度/量能共振走弱, 少动多看",
   "raw": {
    "trend": {
-    "score": 16.0,
-    "detail": "多头1 · 震荡2 · 空头2(共5指数)"
+    "score": 12.0,
+    "detail": "多头1 · 震荡1 · 空头3(共5指数)"
    },
    "volume": {
     "score": 10,
-    "detail": "近5日量能/20日均量 = 0.96(略缩)"
+    "detail": "近5日量能/20日均量 = 0.98(略缩)"
    },
    "breadth": {
     "score": 9.8,
@@ -116,8 +117,8 @@
     "detail": "沪深300 20日年化波动率 18.9%(正常)"
    },
    "newhigh": {
-    "score": 0.9,
-    "detail": "池内 4/45 只处20日新高附近(9%)"
+    "score": 1.1,
+    "detail": "池内 5/45 只处20日新高附近(11%)"
    }
   }
  },
@@ -126,46 +127,46 @@
    "code": "000001.SH",
    "name": "上证指数",
    "role": "全市场基调",
-   "close": 3652.71,
+   "close": 3629.1,
    "state": "震荡",
-   "chg": 0.49,
-   "chg20": -0.09
+   "chg": -0.65,
+   "chg20": -0.14
   },
   {
    "code": "000300.SH",
    "name": "沪深300",
    "role": "红利底仓对标",
-   "close": 4016.95,
-   "state": "震荡",
-   "chg": 0.53,
-   "chg20": -0.67
+   "close": 3989.75,
+   "state": "空头",
+   "chg": -0.68,
+   "chg20": -0.66
   },
   {
    "code": "399006.SZ",
    "name": "创业板指",
    "role": "成长仓对标",
-   "close": 2339.31,
+   "close": 2316.96,
    "state": "空头",
-   "chg": 1.52,
-   "chg20": -6.78
+   "chg": -0.96,
+   "chg20": -4.5
   },
   {
    "code": "000688.SH",
    "name": "科创50",
    "role": "科技成长对标",
-   "close": 1387.14,
+   "close": 1347.97,
    "state": "多头",
-   "chg": 0.44,
-   "chg20": 5.9
+   "chg": -2.82,
+   "chg20": 5.34
   },
   {
    "code": "HSTECH.HI",
    "name": "恒生科技",
    "role": "港股敞口对标",
-   "close": 3549.1,
+   "close": 3560.25,
    "state": "空头",
-   "chg": 0.74,
-   "chg20": -9.74
+   "chg": 0.31,
+   "chg20": -6.63
   }
  ],
  "holdings": [
@@ -177,17 +178,17 @@
    "cost": 405.474,
    "currency": "HKD",
    "fx": 0.86,
-   "close": 349.4,
-   "prev_close": 347.6,
-   "chg": 0.52,
-   "mv": 270436.0,
+   "close": 347.2,
+   "prev_close": 349.4,
+   "chg": -0.63,
+   "mv": 268733.0,
    "cost_amt": 313837.0,
-   "pnl": -13.8,
-   "pnl_amt": -43401.0,
-   "day_pnl": 1393.0,
+   "pnl": -14.4,
+   "pnl_amt": -45104.0,
+   "day_pnl": -1703.0,
    "score": 71.5,
    "scores": {
-    "trend": 4.3,
+    "trend": 6.6,
     "longterm": 71.5,
     "divergence": 50.0,
     "fundamental": 85.0,
@@ -200,11 +201,11 @@
       "detail": "均线空头排列 0/15；MA20 走平/下行 0/10"
      },
      "momentum": {
-      "score": 0.0,
-      "detail": "未突破20日高点395.2 0/15；RS弱于沪深300 -11.7pct 0/15"
+      "score": 2.0,
+      "detail": "未突破20日高点394.6 0/15；RS弱于沪深300 -9.5pct 2/15"
      },
      "volume": {
-      "score": 4.3,
+      "score": 4.6,
       "detail": "量能不足(量比0.9) 0/15"
      },
      "filter": {
@@ -223,7 +224,7 @@
      },
      "cushion": {
       "score": 20.0,
-      "detail": "距52周低点333 +4.9% → 20分"
+      "detail": "距52周低点333 +4.3% → 20分"
      },
      "weekly": {
       "score": 0.0,
@@ -235,7 +236,7 @@
      },
      "discipline": {
       "score": 5.5,
-      "detail": "止损贴近(距 0.9×ATR)｜未破止损｜TP1 过远(距22.4×ATR)｜持仓98日 / 180"
+      "detail": "止损贴近(距 0.9×ATR)｜未破止损｜TP1 过远(距22.8×ATR)｜持仓99日 / 180"
      }
     },
     "divergence": {
@@ -279,7 +280,7 @@
      },
      "pe": {
       "score": 10.0,
-      "detail": "PE(TTM)12.42 → PE≤15 +10"
+      "detail": "PE(TTM)12.68 → PE≤15 +10"
      },
      "pb": {
       "score": null,
@@ -291,39 +292,39 @@
    "advice": "长线价值浮现, 适合分批布局, 留好加仓余地",
    "signals": [
     "PE/价格分位4%(窗口252日) → 35分",
-    "距52周低点333 +4.9% → 20分",
+    "距52周低点333 +4.3% → 20分",
     "⚠卖出纪律: 跌破年线MA250且3日未收回",
     "基本面质量 → 19.6分",
-    "止损贴近(距 0.9×ATR)｜未破止损｜TP1 过远(距22.4×ATR)｜持仓98日 / 180",
-    "吊灯止损线324.81(10日最高−3×ATR)",
-    "建议止损338.92(依据:MA60)",
-    "止盈第一目标610.37, 触发可减半仓"
+    "止损贴近(距 0.9×ATR)｜未破止损｜TP1 过远(距22.8×ATR)｜持仓99日 / 180",
+    "吊灯止损线325.12(10日最高−3×ATR)",
+    "建议止损336.78(依据:MA60)",
+    "止盈第一目标610.58, 触发可减半仓"
    ],
    "hard_stop": 386.094,
    "hard_stop_hit": true,
-   "chandelier": 324.805,
-   "stop_price": 338.918,
+   "chandelier": 325.119,
+   "stop_price": 336.784,
    "stop_method": "MA60",
    "stop_distance_atr": 0.9,
    "stop_distance_pct": 3.0,
    "stop_breached": false,
-   "take_profit_1": 610.37,
+   "take_profit_1": 610.58,
    "take_profit_1_method": "52周高(633.70) − 2×ATR",
    "take_profit_2": 633.7,
    "take_profit_2_method": "52周高(633.70)",
-   "tp1_distance_atr": 22.37,
-   "tp2_distance_atr": 24.37,
+   "tp1_distance_atr": 22.78,
+   "tp2_distance_atr": 24.78,
    "tp1_reached": false,
    "exit_state": {
     "level": "watch",
     "text": "止损缓冲偏紧"
    },
-   "holding_days": 98,
+   "holding_days": 99,
    "time_stop_days": 180,
-   "ma20": 352.51,
-   "ma60": 394.117,
-   "atr": 11.665,
-   "rsi": 41.9,
+   "ma20": 350.54,
+   "ma60": 392.68,
+   "atr": 11.56,
+   "rsi": 40.8,
    "pe": null,
    "pb": null,
    "high252": 633.7,
@@ -334,7 +335,6 @@
    "score_change": 0.0,
    "change_reason": "较上一交易日评分基本持平",
    "spark": [
-    74.2,
     74.2,
     74.2,
     74.2,
@@ -363,6 +363,7 @@
     71.5,
     71.5,
     71.5,
+    71.5,
     71.5
    ]
   },
@@ -374,17 +375,17 @@
    "cost": 90.8159,
    "currency": "HKD",
    "fx": 0.86,
-   "close": 62.8,
-   "prev_close": 61.85,
-   "chg": 1.54,
-   "mv": 54008.0,
+   "close": 62.2,
+   "prev_close": 62.8,
+   "chg": -0.96,
+   "mv": 53492.0,
    "cost_amt": 78102.0,
-   "pnl": -30.8,
-   "pnl_amt": -24094.0,
-   "day_pnl": 817.0,
+   "pnl": -31.5,
+   "pnl_amt": -24610.0,
+   "day_pnl": -516.0,
    "score": 69.5,
    "scores": {
-    "trend": 5.9,
+    "trend": 15.0,
     "longterm": 69.5,
     "divergence": 30.0,
     "fundamental": 55.0,
@@ -398,11 +399,11 @@
      },
      "momentum": {
       "score": 0.0,
-      "detail": "未突破20日高点76.9 0/15；RS弱于沪深300 -17.6pct 0/15"
+      "detail": "未突破20日高点76.9 0/15；RS弱于沪深300 -15.5pct 0/15"
      },
      "volume": {
-      "score": 5.9,
-      "detail": "量能不足(量比1.2) 0/15"
+      "score": 15.0,
+      "detail": "突破放量(量比1.6) 15/15"
      },
      "filter": {
       "score": 0.0,
@@ -416,11 +417,11 @@
     "longterm": {
      "valuation": {
       "score": 35.0,
-      "detail": "PE/价格分位3%(窗口252日) → 35分"
+      "detail": "PE/价格分位2%(窗口252日) → 35分"
      },
      "cushion": {
       "score": 20.0,
-      "detail": "距52周低点59.6 +5.4% → 20分"
+      "detail": "距52周低点59 +5.4% → 20分"
      },
      "weekly": {
       "score": 0.0,
@@ -432,7 +433,7 @@
      },
      "discipline": {
       "score": 5.5,
-      "detail": "止损贴近(距 0.7×ATR)｜未破止损｜TP1 过远(距34.8×ATR)｜持仓91日 / 180"
+      "detail": "止损贴近(距 0.7×ATR)｜未破止损｜TP1 过远(距33.9×ATR)｜持仓92日 / 180"
      }
     },
     "divergence": {
@@ -476,7 +477,7 @@
      },
      "pe": {
       "score": 5.0,
-      "detail": "PE(TTM)26.55 → PE 15–30 +5"
+      "detail": "PE(TTM)27.5 → PE 15–30 +5"
      },
      "pb": {
       "score": null,
@@ -487,44 +488,44 @@
    "status": "分批建仓",
    "advice": "长线价值浮现, 适合分批布局, 留好加仓余地",
    "signals": [
-    "PE/价格分位3%(窗口252日) → 35分",
-    "距52周低点59.6 +5.4% → 20分",
+    "PE/价格分位2%(窗口252日) → 35分",
+    "距52周低点59 +5.4% → 20分",
     "⚠卖出纪律: 跌破年线MA250且3日未收回",
     "基本面质量数据不足",
-    "止损贴近(距 0.7×ATR)｜未破止损｜TP1 过远(距34.8×ATR)｜持仓91日 / 180",
-    "吊灯止损线57.33(10日最高−3×ATR)",
-    "建议止损60.92(依据:MA60)",
-    "止盈第一目标155.85, 触发可减半仓"
+    "止损贴近(距 0.7×ATR)｜未破止损｜TP1 过远(距33.9×ATR)｜持仓92日 / 180",
+    "吊灯止损线57.09(10日最高−3×ATR)",
+    "建议止损60.33(依据:MA60)",
+    "止盈第一目标155.69, 触发可减半仓"
    ],
    "hard_stop": 73.374,
    "hard_stop_hit": true,
-   "chandelier": 57.326,
-   "stop_price": 60.916,
+   "chandelier": 57.085,
+   "stop_price": 60.334,
    "stop_method": "MA60",
-   "stop_distance_atr": 0.7,
+   "stop_distance_atr": 0.68,
    "stop_distance_pct": 3.0,
    "stop_breached": false,
-   "take_profit_1": 155.851,
+   "take_profit_1": 155.69,
    "take_profit_1_method": "52周高(161.20) − 2×ATR",
    "take_profit_2": 161.2,
    "take_profit_2_method": "52周高(161.20)",
-   "tp1_distance_atr": 34.79,
-   "tp2_distance_atr": 36.79,
+   "tp1_distance_atr": 33.94,
+   "tp2_distance_atr": 35.94,
    "tp1_reached": false,
    "exit_state": {
     "level": "watch",
     "text": "止损缓冲偏紧"
    },
-   "holding_days": 91,
+   "holding_days": 92,
    "time_stop_days": 180,
-   "ma20": 64.92,
-   "ma60": 75.81,
-   "atr": 2.675,
-   "rsi": 36.4,
+   "ma20": 64.32,
+   "ma60": 75.379,
+   "atr": 2.755,
+   "rsi": 35.1,
    "pe": null,
    "pb": null,
    "high252": 161.2,
-   "low252": 59.6,
+   "low252": 59.0,
    "error": null,
    "weight": 8.3,
    "score_prev": 69.5,
@@ -558,7 +559,7 @@
     70.7,
     70.7,
     70.7,
-    70.7,
+    69.5,
     69.5,
     69.5
    ]
@@ -571,19 +572,19 @@
    "cost": 21.8703,
    "currency": "CNY",
    "fx": 1.0,
-   "close": 19.29,
-   "prev_close": 18.67,
-   "chg": 3.32,
-   "mv": 96450.0,
+   "close": 19.25,
+   "prev_close": 19.29,
+   "chg": -0.21,
+   "mv": 96250.0,
    "cost_amt": 109352.0,
-   "pnl": -11.8,
-   "pnl_amt": -12902.0,
-   "day_pnl": 3100.0,
-   "score": 75.1,
+   "pnl": -12.0,
+   "pnl_amt": -13102.0,
+   "day_pnl": -200.0,
+   "score": 75.2,
    "scores": {
-    "trend": 25.0,
-    "longterm": 75.1,
-    "divergence": 20.0,
+    "trend": 18.0,
+    "longterm": 75.2,
+    "divergence": 30.0,
     "fundamental": 95.0,
     "exit": null
    },
@@ -594,12 +595,12 @@
       "detail": "均线部分多头 8/15；MA20 走平/下行 0/10"
      },
      "momentum": {
-      "score": 2.0,
-      "detail": "未突破20日高点20.46 0/15；RS弱于沪深300 -5.0pct 2/15"
+      "score": 5.0,
+      "detail": "未突破20日高点20.24 0/15；RS弱于沪深300 -2.5pct 5/15"
      },
      "volume": {
-      "score": 15.0,
-      "detail": "突破放量(量比1.8) 15/15"
+      "score": 5.0,
+      "detail": "量能不足(量比1.0) 0/15"
      },
      "filter": {
       "score": 0.0,
@@ -616,8 +617,8 @@
       "detail": "PE/价格分位7%(窗口252日) → 35分"
      },
      "cushion": {
-      "score": 18.6,
-      "detail": "距52周低点17.2 +12.2% → 18.6分"
+      "score": 18.7,
+      "detail": "距52周低点17.2 +11.9% → 18.7分"
      },
      "weekly": {
       "score": 0.0,
@@ -629,7 +630,7 @@
      },
      "discipline": {
       "score": 5.5,
-      "detail": "止损贴近(距 0.7×ATR)｜未破止损｜TP1 过远(距39.0×ATR)｜持仓98日 / 180"
+      "detail": "止损贴近(距 0.7×ATR)｜未破止损｜TP1 过远(距40.4×ATR)｜持仓99日 / 180"
      }
     },
     "divergence": {
@@ -642,8 +643,8 @@
       "detail": "日线强力系统 绿 → 10分"
      },
      "price_value": {
-      "score": 0.0,
-      "detail": "价格高于EMA13~26区间 0分"
+      "score": 10.0,
+      "detail": "价格处于EMA13~26区间内 10分"
      },
      "false_break": {
       "score": 0.0,
@@ -673,11 +674,11 @@
      },
      "pe": {
       "score": 10.0,
-      "detail": "PE(TTM)11.13 → PE≤15 +10"
+      "detail": "PE(TTM)11.35 → PE≤15 +10"
      },
      "pb": {
       "score": 0.0,
-      "detail": "PB2.27 → PB 1.5–8 +0"
+      "detail": "PB2.32 → PB 1.5–8 +0"
      }
     }
    },
@@ -685,50 +686,49 @@
    "advice": "估值/位置/结构/基本面共振, 可按长线计划建仓或加仓",
    "signals": [
     "PE/价格分位7%(窗口252日) → 35分",
-    "距52周低点17.2 +12.2% → 18.6分",
+    "距52周低点17.2 +11.9% → 18.7分",
     "⚠卖出纪律: 跌破年线MA250且3日未收回",
     "基本面质量 → 25.0分",
-    "止损贴近(距 0.7×ATR)｜未破止损｜TP1 过远(距39.0×ATR)｜持仓98日 / 180",
-    "吊灯止损线17.30(10日最高−3×ATR)",
-    "建议止损18.71(依据:MA60)",
-    "止盈第一目标50.75, 触发可减半仓"
+    "止损贴近(距 0.7×ATR)｜未破止损｜TP1 过远(距40.4×ATR)｜持仓99日 / 180",
+    "吊灯止损线17.38(10日最高−3×ATR)",
+    "建议止损18.67(依据:MA60)",
+    "止盈第一目标50.80, 触发可减半仓"
    ],
    "hard_stop": 18.87,
    "hard_stop_hit": false,
-   "chandelier": 17.3,
-   "stop_price": 18.711,
+   "chandelier": 17.377,
+   "stop_price": 18.672,
    "stop_method": "MA60",
-   "stop_distance_atr": 0.72,
+   "stop_distance_atr": 0.74,
    "stop_distance_pct": 3.0,
    "stop_breached": false,
-   "take_profit_1": 50.751,
+   "take_profit_1": 50.802,
    "take_profit_1_method": "52周高(52.36) − 2×ATR",
    "take_profit_2": 52.364,
    "take_profit_2_method": "52周高(52.36)",
-   "tp1_distance_atr": 39.01,
-   "tp2_distance_atr": 41.01,
+   "tp1_distance_atr": 40.4,
+   "tp2_distance_atr": 42.4,
    "tp1_reached": false,
    "exit_state": {
     "level": "watch",
     "text": "止损缓冲偏紧"
    },
-   "holding_days": 98,
+   "holding_days": 99,
    "time_stop_days": 180,
-   "ma20": 18.634,
-   "ma60": 20.908,
-   "atr": 0.807,
-   "rsi": 49.8,
+   "ma20": 18.603,
+   "ma60": 20.809,
+   "atr": 0.781,
+   "rsi": 49.5,
    "pe": null,
    "pb": null,
    "high252": 52.364,
    "low252": 17.2,
    "error": null,
    "weight": 14.9,
-   "score_prev": 76.3,
-   "score_change": -1.2,
-   "change_reason": "↓1.2 分：位置安全垫 20→18.6(-1.4)",
+   "score_prev": 75.1,
+   "score_change": 0.1,
+   "change_reason": "↑0.1 分：位置安全垫 18.6→18.7(+0.1)",
    "spark": [
-    77.2,
     77.2,
     77.1,
     74.5,
@@ -757,7 +757,8 @@
     76.3,
     76.3,
     76.3,
-    75.1
+    75.1,
+    75.2
    ]
   },
   {
@@ -768,17 +769,17 @@
    "cost": 1.0404,
    "currency": "CNY",
    "fx": 1.0,
-   "close": 0.919,
-   "prev_close": 0.897,
-   "chg": 2.45,
-   "mv": 45950.0,
+   "close": 0.926,
+   "prev_close": 0.919,
+   "chg": 0.76,
+   "mv": 46300.0,
    "cost_amt": 52020.0,
-   "pnl": -11.7,
-   "pnl_amt": -6070.0,
-   "day_pnl": 1100.0,
+   "pnl": -11.0,
+   "pnl_amt": -5720.0,
+   "day_pnl": 350.0,
    "score": 70.7,
    "scores": {
-    "trend": 17.0,
+    "trend": 7.3,
     "longterm": 70.7,
     "divergence": 50.0,
     "fundamental": 50.0,
@@ -792,11 +793,11 @@
      },
      "momentum": {
       "score": 2.0,
-      "detail": "未突破20日高点1.038 0/15；RS弱于沪深300 -9.9pct 2/15"
+      "detail": "未突破20日高点1.029 0/15；RS弱于沪深300 -8.2pct 2/15"
      },
      "volume": {
-      "score": 15.0,
-      "detail": "突破放量(量比2.3) 15/15"
+      "score": 5.3,
+      "detail": "量能不足(量比1.1) 0/15"
      },
      "filter": {
       "score": 0.0,
@@ -814,7 +815,7 @@
      },
      "cushion": {
       "score": 20.0,
-      "detail": "距52周低点0.852 +7.9% → 20分"
+      "detail": "距52周低点0.852 +8.7% → 20分"
      },
      "weekly": {
       "score": 0.0,
@@ -826,7 +827,7 @@
      },
      "discipline": {
       "score": 6.5,
-      "detail": "止损贴近(距 0.8×ATR)｜未破止损｜TP1 过远(距22.5×ATR)｜持仓83日 < 阈值180日的一半"
+      "detail": "止损贴近(距 0.8×ATR)｜未破止损｜TP1 过远(距22.6×ATR)｜持仓84日 < 阈值180日的一半"
      }
     },
     "divergence": {
@@ -882,50 +883,49 @@
    "advice": "长线价值浮现, 适合分批布局, 留好加仓余地",
    "signals": [
     "价格分位6%(窗口252日) → 35分",
-    "距52周低点0.852 +7.9% → 20分",
+    "距52周低点0.852 +8.7% → 20分",
     "⚠卖出纪律: 跌破年线MA250且3日未收回",
     "ETF 不适用",
-    "止损贴近(距 0.8×ATR)｜未破止损｜TP1 过远(距22.5×ATR)｜持仓83日 < 阈值180日的一半",
+    "止损贴近(距 0.8×ATR)｜未破止损｜TP1 过远(距22.6×ATR)｜持仓84日 < 阈值180日的一半",
     "吊灯止损线0.84(10日最高−3×ATR)",
-    "建议止损0.89(依据:MA60)",
+    "建议止损0.90(依据:MA60)",
     "止盈第一目标1.68, 触发可减半仓"
    ],
    "hard_stop": 0.74,
    "hard_stop_hit": false,
-   "chandelier": 0.843,
-   "stop_price": 0.891,
+   "chandelier": 0.844,
+   "stop_price": 0.898,
    "stop_method": "MA60",
-   "stop_distance_atr": 0.82,
+   "stop_distance_atr": 0.83,
    "stop_distance_pct": 3.0,
    "stop_breached": false,
-   "take_profit_1": 1.678,
+   "take_profit_1": 1.679,
    "take_profit_1_method": "52周高(1.75) − 2×ATR",
    "take_profit_2": 1.746,
    "take_profit_2_method": "52周高(1.75)",
-   "tp1_distance_atr": 22.49,
-   "tp2_distance_atr": 24.49,
+   "tp1_distance_atr": 22.63,
+   "tp2_distance_atr": 24.63,
    "tp1_reached": false,
    "exit_state": {
     "level": "watch",
     "text": "止损缓冲偏紧"
    },
-   "holding_days": 83,
+   "holding_days": 84,
    "time_stop_days": 180,
-   "ma20": 0.916,
-   "ma60": 0.999,
-   "atr": 0.034,
-   "rsi": 46.3,
+   "ma20": 0.912,
+   "ma60": 0.996,
+   "atr": 0.033,
+   "rsi": 47.7,
    "pe": null,
    "pb": null,
    "high252": 1.746,
    "low252": 0.852,
    "error": null,
-   "weight": 7.1,
+   "weight": 7.2,
    "score_prev": 70.7,
    "score_change": 0.0,
    "change_reason": "较上一交易日评分基本持平",
    "spark": [
-    79.9,
     70.7,
     79.2,
     78.5,
@@ -954,6 +954,7 @@
     70.7,
     70.7,
     70.7,
+    70.7,
     70.7
    ]
   },
@@ -965,53 +966,53 @@
    "cost": -82.8039,
    "currency": "CNY",
    "fx": 1.0,
-   "close": 41.35,
-   "prev_close": 41.84,
-   "chg": -1.17,
-   "mv": 4135.0,
+   "close": 42.24,
+   "prev_close": 41.35,
+   "chg": 2.15,
+   "mv": 4224.0,
    "cost_amt": -8280.0,
-   "pnl": 149.9,
-   "pnl_amt": 12415.0,
-   "day_pnl": -49.0,
-   "score": 47.9,
+   "pnl": 151.0,
+   "pnl_amt": 12504.0,
+   "day_pnl": 89.0,
+   "score": 47.2,
    "scores": {
-    "trend": 45.8,
-    "longterm": 47.9,
-    "divergence": 40.0,
+    "trend": 69.8,
+    "longterm": 47.2,
+    "divergence": 50.0,
     "fundamental": 70.0,
     "exit": null
    },
    "dims": {
     "trend": {
      "structure": {
-      "score": 15.0,
-      "detail": "均线多头排列 15/15；MA20 走平/下行 0/10"
+      "score": 25.0,
+      "detail": "均线多头排列 15/15；MA20 上行 10/10"
      },
      "momentum": {
-      "score": 5.0,
-      "detail": "未突破20日高点43.55 0/15；RS弱于沪深300 -1.0pct 5/15"
+      "score": 18.0,
+      "detail": "逼近20日新高(43.5, 差距<3%) 8/15；RS强于沪深300 +0.9pct 10/15"
      },
      "volume": {
-      "score": 4.6,
-      "detail": "量能不足(量比0.9) 0/15"
+      "score": 4.8,
+      "detail": "量能不足(量比1.0) 0/15"
      },
      "filter": {
       "score": 7.0,
       "detail": "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期多头区 7/7"
      },
      "position": {
-      "score": 14.2,
-      "detail": "距52周高点49.3 -16%"
+      "score": 15.0,
+      "detail": "距52周高点49.3 -14%"
      }
     },
     "longterm": {
      "valuation": {
-      "score": 8.0,
-      "detail": "PE/价格分位67%(窗口252日) → 8分"
+      "score": 5.0,
+      "detail": "PE/价格分位76%(窗口252日) → 5分"
      },
      "cushion": {
-      "score": 8.0,
-      "detail": "距52周低点32.31 +28.0% → 8.0分"
+      "score": 6.2,
+      "detail": "距52周低点32.31 +30.7% → 6.2分"
      },
      "weekly": {
       "score": 20.0,
@@ -1022,8 +1023,8 @@
       "detail": "基本面质量 → 10.2分"
      },
      "discipline": {
-      "score": 7.5,
-      "detail": "止损贴近(距 0.8×ATR)｜未破止损｜可触 TP1(距1.3×ATR)｜持仓98日 / 180"
+      "score": 11.5,
+      "detail": "止损缓冲中等(距 1.2×ATR)｜未破止损｜接近 TP1(距1.0×ATR)｜持仓99日 / 180"
      }
     },
     "divergence": {
@@ -1040,8 +1041,8 @@
       "detail": "价格高于EMA13~26区间 0分"
      },
      "false_break": {
-      "score": 10.0,
-      "detail": "已发生冲高回落(假突破) 10分"
+      "score": 20.0,
+      "detail": "逼近前高, 假突破将要发生 20分"
      },
      "divergence_ok": {
       "score": 10.0,
@@ -1067,62 +1068,61 @@
      },
      "pe": {
       "score": 5.0,
-      "detail": "PE(TTM)26.8 → PE 15–30 +5"
+      "detail": "PE(TTM)27.98 → PE 15–30 +5"
      },
      "pb": {
       "score": 0.0,
-      "detail": "PB3.22 → PB 1.5–8 +0"
+      "detail": "PB3.37 → PB 1.5–8 +0"
      }
     }
    },
    "status": "持有观察",
    "advice": "持有现有仓位, 不追加, 等估值或结构进一步改善",
    "signals": [
-    "PE/价格分位67%(窗口252日) → 8分",
-    "距52周低点32.31 +28.0% → 8.0分",
+    "PE/价格分位76%(窗口252日) → 5分",
+    "距52周低点32.31 +30.7% → 6.2分",
     "周线MACD多头 +8；位于年线上方 +8；年线上行 +4",
     "基本面质量 → 10.2分",
-    "止损贴近(距 0.8×ATR)｜未破止损｜可触 TP1(距1.3×ATR)｜持仓98日 / 180",
-    "吊灯止损线36.26(10日最高−3×ATR)",
-    "建议止损39.40(依据:MA20)",
-    "止盈第一目标44.47, 触发可减半仓"
+    "止损缓冲中等(距 1.2×ATR)｜未破止损｜接近 TP1(距1.0×ATR)｜持仓99日 / 180",
+    "吊灯止损线36.33(10日最高−3×ATR)",
+    "建议止损39.41(依据:MA20)",
+    "止盈第一目标44.52, 触发可减半仓"
    ],
    "hard_stop": -232.804,
    "hard_stop_hit": false,
-   "chandelier": 36.258,
-   "stop_price": 39.403,
+   "chandelier": 36.327,
+   "stop_price": 39.408,
    "stop_method": "MA20",
-   "stop_distance_atr": 0.81,
-   "stop_distance_pct": 4.7,
+   "stop_distance_atr": 1.18,
+   "stop_distance_pct": 6.7,
    "stop_breached": false,
-   "take_profit_1": 44.472,
+   "take_profit_1": 44.518,
    "take_profit_1_method": "52周高(49.30) − 2×ATR",
    "take_profit_2": 49.3,
    "take_profit_2_method": "52周高(49.30)",
-   "tp1_distance_atr": 1.29,
-   "tp2_distance_atr": 3.29,
+   "tp1_distance_atr": 0.95,
+   "tp2_distance_atr": 2.95,
    "tp1_reached": false,
    "exit_state": {
-    "level": "watch",
-    "text": "止损缓冲偏紧"
+    "level": "ok",
+    "text": "建议有效"
    },
-   "holding_days": 98,
+   "holding_days": 99,
    "time_stop_days": 180,
-   "ma20": 39.403,
-   "ma60": 39.065,
-   "atr": 2.414,
-   "rsi": 53.7,
+   "ma20": 39.408,
+   "ma60": 39.167,
+   "atr": 2.391,
+   "rsi": 56.0,
    "pe": null,
    "pb": null,
    "high252": 49.3,
    "low252": 32.31,
    "error": null,
-   "weight": 0.6,
-   "score_prev": 46.2,
-   "score_change": 1.7,
-   "change_reason": "↑1.7 分：估值分位 5→8(+3.0)；出场纪律 9.5→7.5(-2.0)；位置安全垫 7→8(+1.0)",
+   "weight": 0.7,
+   "score_prev": 47.9,
+   "score_change": -0.7,
+   "change_reason": "↓0.7 分：出场纪律 7.5→11.5(+4.0)；估值分位 8→5(-3.0)；位置安全垫 8→6.2(-1.8)",
    "spark": [
-    43.7,
     47.3,
     44.2,
     46.7,
@@ -1151,7 +1151,8 @@
     43.4,
     51.4,
     46.2,
-    47.9
+    47.9,
+    47.2
    ]
   },
   {
@@ -1162,19 +1163,19 @@
    "cost": -52.1031,
    "currency": "CNY",
    "fx": 1.0,
-   "close": 104.71,
-   "prev_close": 105.7,
-   "chg": -0.94,
-   "mv": 10471.0,
+   "close": 105.35,
+   "prev_close": 104.71,
+   "chg": 0.61,
+   "mv": 10535.0,
    "cost_amt": -5210.0,
-   "pnl": 301.0,
-   "pnl_amt": 15681.0,
-   "day_pnl": -99.0,
-   "score": 41.7,
+   "pnl": 302.2,
+   "pnl_amt": 15745.0,
+   "day_pnl": 64.0,
+   "score": 41.2,
    "scores": {
-    "trend": 50.6,
-    "longterm": 41.7,
-    "divergence": 20.0,
+    "trend": 47.0,
+    "longterm": 41.2,
+    "divergence": 10.0,
     "fundamental": 50.0,
     "exit": null
    },
@@ -1185,12 +1186,12 @@
       "detail": "均线空头排列 0/15；MA20 上行 10/10"
      },
      "momentum": {
-      "score": 15.0,
-      "detail": "未突破20日高点109.79 0/15；RS强于沪深300 +6.8pct 15/15"
+      "score": 10.0,
+      "detail": "未突破20日高点109.79 0/15；RS强于沪深300 +4.5pct 10/15"
      },
      "volume": {
-      "score": 3.6,
-      "detail": "量能不足(量比0.7) 0/15"
+      "score": 5.0,
+      "detail": "量能不足(量比1.0) 0/15"
      },
      "filter": {
       "score": 7.0,
@@ -1198,17 +1199,17 @@
      },
      "position": {
       "score": 15.0,
-      "detail": "距52周高点109.79 -5%"
+      "detail": "距52周高点109.79 -4%"
      }
     },
     "longterm": {
      "valuation": {
       "score": 0.0,
-      "detail": "PE/价格分位95%(窗口252日) → 0分"
+      "detail": "PE/价格分位96%(窗口252日) → 0分"
      },
      "cushion": {
-      "score": 9.1,
-      "detail": "距52周低点82.87 +26.4% → 9.1分"
+      "score": 8.6,
+      "detail": "距52周低点82.87 +27.1% → 8.6分"
      },
      "weekly": {
       "score": 20.0,
@@ -1220,7 +1221,7 @@
      },
      "discipline": {
       "score": 12.0,
-      "detail": "止损缓冲中等(距 1.3×ATR)｜未破止损｜已触及 TP1(距0.1×ATR)｜持仓98日 / 180"
+      "detail": "止损缓冲中等(距 1.3×ATR)｜未破止损｜已触及 TP1(距-0.1×ATR)｜持仓99日 / 180"
      }
     },
     "divergence": {
@@ -1229,16 +1230,16 @@
       "detail": "周线强力系统 蓝 → 0分"
      },
      "d_impulse": {
-      "score": 0.0,
-      "detail": "日线强力系统 蓝 → 0分"
+      "score": 10.0,
+      "detail": "日线强力系统 绿 → 10分"
      },
      "price_value": {
-      "score": 10.0,
-      "detail": "价格处于EMA13~26区间内 10分"
+      "score": 0.0,
+      "detail": "价格高于EMA13~26区间 0分"
      },
      "false_break": {
-      "score": 10.0,
-      "detail": "已发生冲高回落(假突破) 10分"
+      "score": 0.0,
+      "detail": "无假突破结构 0分"
      },
      "divergence_ok": {
       "score": 0.0,
@@ -1264,7 +1265,7 @@
      },
      "pe": {
       "score": 5.0,
-      "detail": "PE(TTM)17.92 → PE 15–30 +5"
+      "detail": "PE(TTM)17.87 → PE 15–30 +5"
      },
      "pb": {
       "score": 0.0,
@@ -1275,51 +1276,50 @@
    "status": "不加仓",
    "advice": "长线维度暂不支持加仓, 仅持有或按卖出纪律处理",
    "signals": [
-    "PE/价格分位95%(窗口252日) → 0分",
-    "距52周低点82.87 +26.4% → 9.1分",
+    "PE/价格分位96%(窗口252日) → 0分",
+    "距52周低点82.87 +27.1% → 8.6分",
     "周线MACD多头 +8；位于年线上方 +8；年线上行 +4",
     "基本面质量 → 5.6分",
-    "止损缓冲中等(距 1.3×ATR)｜未破止损｜已触及 TP1(距0.1×ATR)｜持仓98日 / 180",
-    "吊灯止损线101.95(10日最高−3×ATR)",
-    "建议止损101.57(依据:MA20)",
-    "止盈第一目标104.96, 触发可减半仓"
+    "止损缓冲中等(距 1.3×ATR)｜未破止损｜已触及 TP1(距-0.1×ATR)｜持仓99日 / 180",
+    "吊灯止损线99.52(10日最高−3×ATR)",
+    "建议止损102.19(依据:MA20)",
+    "止盈第一目标105.07, 触发可减半仓"
    ],
    "hard_stop": -202.103,
    "hard_stop_hit": false,
-   "chandelier": 101.953,
-   "stop_price": 101.569,
+   "chandelier": 99.517,
+   "stop_price": 102.189,
    "stop_method": "MA20",
-   "stop_distance_atr": 1.3,
+   "stop_distance_atr": 1.34,
    "stop_distance_pct": 3.0,
    "stop_breached": false,
-   "take_profit_1": 104.958,
+   "take_profit_1": 105.068,
    "take_profit_1_method": "52周高(109.79) − 2×ATR",
    "take_profit_2": 109.79,
    "take_profit_2_method": "52周高(109.79)",
-   "tp1_distance_atr": 0.1,
-   "tp2_distance_atr": 2.1,
-   "tp1_reached": false,
+   "tp1_distance_atr": -0.12,
+   "tp2_distance_atr": 1.88,
+   "tp1_reached": true,
    "exit_state": {
-    "level": "warm",
-    "text": "已触止盈位"
+    "level": "ok",
+    "text": "建议有效"
    },
-   "holding_days": 98,
+   "holding_days": 99,
    "time_stop_days": 180,
-   "ma20": 105.562,
-   "ma60": 100.895,
-   "atr": 2.416,
-   "rsi": 51.8,
+   "ma20": 105.757,
+   "ma60": 101.073,
+   "atr": 2.361,
+   "rsi": 53.7,
    "pe": null,
    "pb": null,
    "high252": 109.79,
    "low252": 82.87,
    "error": null,
    "weight": 1.6,
-   "score_prev": 35.6,
-   "score_change": 6.1,
-   "change_reason": "↑6.1 分：出场纪律 6→12(+6.0)；位置安全垫 8.3→9.1(+0.8)",
+   "score_prev": 41.7,
+   "score_change": -0.5,
+   "change_reason": "↓0.5 分：位置安全垫 9.1→8.6(-0.5)",
    "spark": [
-    42.2,
     40.0,
     43.0,
     42.4,
@@ -1348,7 +1348,8 @@
     35.9,
     36.1,
     35.6,
-    41.7
+    41.7,
+    41.2
    ]
   },
   {
@@ -1359,35 +1360,35 @@
    "cost": 26.1835,
    "currency": "CNY",
    "fx": 1.0,
-   "close": 25.16,
-   "prev_close": 24.8,
-   "chg": 1.45,
-   "mv": 100640.0,
+   "close": 24.76,
+   "prev_close": 25.16,
+   "chg": -1.59,
+   "mv": 99040.0,
    "cost_amt": 104734.0,
-   "pnl": -3.9,
-   "pnl_amt": -4094.0,
-   "day_pnl": 1440.0,
-   "score": 76.3,
+   "pnl": -5.4,
+   "pnl_amt": -5694.0,
+   "day_pnl": -1600.0,
+   "score": 77.2,
    "scores": {
-    "trend": 15.4,
-    "longterm": 76.3,
-    "divergence": 50.0,
+    "trend": 22.0,
+    "longterm": 77.2,
+    "divergence": 40.0,
     "fundamental": 90.0,
     "exit": null
    },
    "dims": {
     "trend": {
      "structure": {
-      "score": 8.0,
-      "detail": "均线部分多头 8/15；MA20 走平/下行 0/10"
+      "score": 15.0,
+      "detail": "均线多头排列 15/15；MA20 走平/下行 0/10"
      },
      "momentum": {
       "score": 2.0,
-      "detail": "未突破20日高点26.68 0/15；RS弱于沪深300 -5.4pct 2/15"
+      "detail": "未突破20日高点26.24 0/15；RS弱于沪深300 -5.5pct 2/15"
      },
      "volume": {
-      "score": 5.4,
-      "detail": "量能不足(量比1.1) 0/15"
+      "score": 5.0,
+      "detail": "量能不足(量比1.0) 0/15"
      },
      "filter": {
       "score": 0.0,
@@ -1395,17 +1396,17 @@
      },
      "position": {
       "score": 0.0,
-      "detail": "距52周高点44.14 -43%"
+      "detail": "距52周高点44.14 -44%"
      }
     },
     "longterm": {
      "valuation": {
       "score": 35.0,
-      "detail": "PE/价格分位8%(窗口252日) → 35分"
+      "detail": "PE/价格分位6%(窗口252日) → 35分"
      },
      "cushion": {
-      "score": 19.0,
-      "detail": "距52周低点22.56 +11.5% → 19.0分"
+      "score": 20.0,
+      "detail": "距52周低点22.56 +9.8% → 20分"
      },
      "weekly": {
       "score": 0.0,
@@ -1417,7 +1418,7 @@
      },
      "discipline": {
       "score": 6.5,
-      "detail": "止损贴近(距 0.8×ATR)｜未破止损｜TP1 过远(距17.2×ATR)｜持仓13日 < 阈值180日的一半"
+      "detail": "止损贴近(距 0.8×ATR)｜未破止损｜TP1 过远(距17.6×ATR)｜持仓14日 < 阈值180日的一半"
      }
     },
     "divergence": {
@@ -1426,8 +1427,8 @@
       "detail": "周线强力系统 蓝 → 20分"
      },
      "d_impulse": {
-      "score": 10.0,
-      "detail": "日线强力系统 绿 → 10分"
+      "score": 0.0,
+      "detail": "日线强力系统 蓝 → 0分"
      },
      "price_value": {
       "score": 10.0,
@@ -1461,60 +1462,60 @@
      },
      "pe": {
       "score": 10.0,
-      "detail": "PE(TTM)9.08 → PE≤15 +10"
+      "detail": "PE(TTM)9.22 → PE≤15 +10"
      },
      "pb": {
       "score": 0.0,
-      "detail": "PB3.11 → PB 1.5–8 +0"
+      "detail": "PB3.16 → PB 1.5–8 +0"
      }
     }
    },
    "status": "积极建仓区",
    "advice": "估值/位置/结构/基本面共振, 可按长线计划建仓或加仓",
    "signals": [
-    "PE/价格分位8%(窗口252日) → 35分",
-    "距52周低点22.56 +11.5% → 19.0分",
+    "PE/价格分位6%(窗口252日) → 35分",
+    "距52周低点22.56 +9.8% → 20分",
     "⚠卖出纪律: 跌破年线MA250且3日未收回",
     "基本面质量 → 25.0分",
-    "止损贴近(距 0.8×ATR)｜未破止损｜TP1 过远(距17.2×ATR)｜持仓13日 < 阈值180日的一半",
-    "吊灯止损线22.52(10日最高−3×ATR)",
-    "建议止损24.41(依据:MA60)",
-    "止盈第一目标42.17, 触发可减半仓"
+    "止损贴近(距 0.8×ATR)｜未破止损｜TP1 过远(距17.6×ATR)｜持仓14日 < 阈值180日的一半",
+    "吊灯止损线22.51(10日最高−3×ATR)",
+    "建议止损24.02(依据:MA60)",
+    "止盈第一目标42.16, 触发可减半仓"
    ],
    "hard_stop": 22.433,
    "hard_stop_hit": false,
-   "chandelier": 22.521,
-   "stop_price": 24.405,
+   "chandelier": 22.51,
+   "stop_price": 24.017,
    "stop_method": "MA60",
-   "stop_distance_atr": 0.77,
+   "stop_distance_atr": 0.75,
    "stop_distance_pct": 3.0,
    "stop_breached": false,
-   "take_profit_1": 42.168,
+   "take_profit_1": 42.16,
    "take_profit_1_method": "52周高(44.14) − 2×ATR",
    "take_profit_2": 44.14,
    "take_profit_2_method": "52周高(44.14)",
-   "tp1_distance_atr": 17.25,
-   "tp2_distance_atr": 19.25,
+   "tp1_distance_atr": 17.57,
+   "tp2_distance_atr": 19.57,
    "tp1_reached": false,
    "exit_state": {
     "level": "watch",
     "text": "止损缓冲偏紧"
    },
-   "holding_days": 13,
+   "holding_days": 14,
    "time_stop_days": 180,
-   "ma20": 24.566,
-   "ma60": 27.913,
-   "atr": 0.986,
-   "rsi": 47.2,
+   "ma20": 24.485,
+   "ma60": 27.757,
+   "atr": 0.99,
+   "rsi": 44.4,
    "pe": null,
    "pb": null,
    "high252": 44.14,
    "low252": 22.56,
    "error": null,
-   "weight": 15.5,
-   "score_prev": 77.2,
-   "score_change": -0.9,
-   "change_reason": "↓0.9 分：位置安全垫 20→19(-1.0)",
+   "weight": 15.4,
+   "score_prev": 76.3,
+   "score_change": 0.9,
+   "change_reason": "↑0.9 分：位置安全垫 19→20(+1.0)",
    "spark": [
     null,
     null,
@@ -1535,7 +1536,6 @@
     null,
     null,
     null,
-    null,
     77.1,
     77.1,
     77.1,
@@ -1545,7 +1545,8 @@
     77.2,
     77.1,
     77.2,
-    76.3
+    76.3,
+    77.2
    ]
   },
   {
@@ -1556,19 +1557,19 @@
    "cost": 1.2331,
    "currency": "CNY",
    "fx": 1.0,
-   "close": 1.208,
-   "prev_close": 1.205,
+   "close": 1.211,
+   "prev_close": 1.208,
    "chg": 0.25,
-   "mv": 33824.0,
+   "mv": 33908.0,
    "cost_amt": 34527.0,
-   "pnl": -2.0,
-   "pnl_amt": -703.0,
+   "pnl": -1.8,
+   "pnl_amt": -619.0,
    "day_pnl": 84.0,
-   "score": 54.3,
+   "score": 54.0,
    "scores": {
-    "trend": 55.4,
-    "longterm": 54.3,
-    "divergence": 60.0,
+    "trend": 53.9,
+    "longterm": 54.0,
+    "divergence": 30.0,
     "fundamental": 50.0,
     "exit": null
    },
@@ -1580,11 +1581,11 @@
      },
      "momentum": {
       "score": 18.0,
-      "detail": "逼近20日新高(1.239, 差距<3%) 8/15；RS强于沪深300 +1.7pct 10/15"
+      "detail": "逼近20日新高(1.239, 差距<3%) 8/15；RS强于沪深300 +0.8pct 10/15"
      },
      "volume": {
-      "score": 5.4,
-      "detail": "量能不足(量比1.1) 0/15"
+      "score": 3.9,
+      "detail": "量能不足(量比0.8) 0/15"
      },
      "filter": {
       "score": 7.0,
@@ -1592,17 +1593,17 @@
      },
      "position": {
       "score": 15.0,
-      "detail": "距52周高点1.239 -3%"
+      "detail": "距52周高点1.239 -2%"
      }
     },
     "longterm": {
      "valuation": {
       "score": 0.0,
-      "detail": "价格分位93%(窗口252日) → 0分"
+      "detail": "价格分位94%(窗口252日) → 0分"
      },
      "cushion": {
-      "score": 15.2,
-      "detail": "距52周低点1.031 +17.2% → 15.2分"
+      "score": 15.0,
+      "detail": "距52周低点1.031 +17.5% → 15.0分"
      },
      "weekly": {
       "score": 20.0,
@@ -1614,7 +1615,7 @@
      },
      "discipline": {
       "score": 12.0,
-      "detail": "止损安全(距 2.3×ATR)｜未破止损｜已触及 TP1(距-0.0×ATR)｜持仓13日 < 阈值180日的一半"
+      "detail": "止损安全(距 2.3×ATR)｜未破止损｜已触及 TP1(距-0.2×ATR)｜持仓14日 < 阈值180日的一半"
      }
     },
     "divergence": {
@@ -1623,12 +1624,12 @@
       "detail": "周线强力系统 蓝 → 0分"
      },
      "d_impulse": {
-      "score": 20.0,
-      "detail": "日线强力系统 蓝 → 20分"
+      "score": 10.0,
+      "detail": "日线强力系统 绿 → 10分"
      },
      "price_value": {
-      "score": 20.0,
-      "detail": "价格低于EMA13~26区间 20分"
+      "score": 0.0,
+      "detail": "价格高于EMA13~26区间 0分"
      },
      "false_break": {
       "score": 20.0,
@@ -1669,51 +1670,50 @@
    "status": "持有观察",
    "advice": "持有现有仓位, 不追加, 等估值或结构进一步改善",
    "signals": [
-    "价格分位93%(窗口252日) → 0分",
-    "距52周低点1.031 +17.2% → 15.2分",
+    "价格分位94%(窗口252日) → 0分",
+    "距52周低点1.031 +17.5% → 15.0分",
     "周线MACD多头 +8；位于年线上方 +8；年线上行 +4",
     "ETF 不适用",
-    "止损安全(距 2.3×ATR)｜未破止损｜已触及 TP1(距-0.0×ATR)｜持仓13日 < 阈值180日的一半",
+    "止损安全(距 2.3×ATR)｜未破止损｜已触及 TP1(距-0.2×ATR)｜持仓14日 < 阈值180日的一半",
     "吊灯止损线1.18(10日最高−3×ATR)",
     "建议止损1.17(依据:MA20)",
     "止盈第一目标1.21, 触发可减半仓"
    ],
    "hard_stop": 0.697,
    "hard_stop_hit": false,
-   "chandelier": 1.179,
-   "stop_price": 1.172,
+   "chandelier": 1.176,
+   "stop_price": 1.175,
    "stop_method": "MA20",
-   "stop_distance_atr": 2.31,
+   "stop_distance_atr": 2.34,
    "stop_distance_pct": 3.0,
    "stop_breached": false,
    "take_profit_1": 1.208,
    "take_profit_1_method": "52周高(1.24) − 2×ATR",
    "take_profit_2": 1.239,
    "take_profit_2_method": "52周高(1.24)",
-   "tp1_distance_atr": -0.02,
-   "tp2_distance_atr": 1.98,
+   "tp1_distance_atr": -0.2,
+   "tp2_distance_atr": 1.8,
    "tp1_reached": true,
    "exit_state": {
     "level": "ok",
     "text": "建议有效"
    },
-   "holding_days": 13,
+   "holding_days": 14,
    "time_stop_days": 180,
    "ma20": 1.217,
-   "ma60": 1.192,
+   "ma60": 1.193,
    "atr": 0.016,
-   "rsi": 50.0,
+   "rsi": 51.7,
    "pe": null,
    "pb": null,
    "high252": 1.239,
    "low252": 1.031,
    "error": null,
-   "weight": 5.2,
-   "score_prev": 54.5,
-   "score_change": -0.2,
-   "change_reason": "↓0.2 分：位置安全垫 15.4→15.2(-0.2)",
+   "weight": 5.3,
+   "score_prev": 54.3,
+   "score_change": -0.3,
+   "change_reason": "↓0.3 分：位置安全垫 15.2→15(-0.2)",
    "spark": [
-    null,
     null,
     null,
     null,
@@ -1742,7 +1742,8 @@
     53.9,
     54.3,
     54.5,
-    54.3
+    54.3,
+    54.0
    ]
   },
   {
@@ -1753,19 +1754,19 @@
    "cost": 0.724,
    "currency": "CNY",
    "fx": 1.0,
-   "close": 0.751,
-   "prev_close": 0.743,
-   "chg": 1.08,
-   "mv": 33044.0,
+   "close": 0.737,
+   "prev_close": 0.751,
+   "chg": -1.86,
+   "mv": 32428.0,
    "cost_amt": 31856.0,
-   "pnl": 3.7,
-   "pnl_amt": 1188.0,
-   "day_pnl": 352.0,
-   "score": 69.2,
+   "pnl": 1.8,
+   "pnl_amt": 572.0,
+   "day_pnl": -616.0,
+   "score": 70.7,
    "scores": {
-    "trend": 18.7,
-    "longterm": 69.2,
-    "divergence": 50.0,
+    "trend": 17.0,
+    "longterm": 70.7,
+    "divergence": 30.0,
     "fundamental": 50.0,
     "exit": null
    },
@@ -1777,11 +1778,11 @@
      },
      "momentum": {
       "score": 5.0,
-      "detail": "未突破20日高点0.823 0/15；RS弱于沪深300 -1.5pct 5/15"
+      "detail": "未突破20日高点0.823 0/15；RS弱于沪深300 -0.1pct 5/15"
      },
      "volume": {
-      "score": 5.7,
-      "detail": "量能不足(量比1.1) 0/15"
+      "score": 4.0,
+      "detail": "量能不足(量比0.8) 0/15"
      },
      "filter": {
       "score": 0.0,
@@ -1789,17 +1790,17 @@
      },
      "position": {
       "score": 0.0,
-      "detail": "距52周高点1.485 -49%"
+      "detail": "距52周高点1.485 -50%"
      }
     },
     "longterm": {
      "valuation": {
       "score": 35.0,
-      "detail": "价格分位8%(窗口252日) → 35分"
+      "detail": "价格分位6%(窗口252日) → 35分"
      },
      "cushion": {
-      "score": 18.7,
-      "detail": "距52周低点0.671 +11.9% → 18.7分"
+      "score": 20.0,
+      "detail": "距52周低点0.671 +9.8% → 20分"
      },
      "weekly": {
       "score": 0.0,
@@ -1811,7 +1812,7 @@
      },
      "discipline": {
       "score": 6.5,
-      "detail": "止损贴近(距 0.6×ATR)｜未破止损｜TP1 过远(距17.5×ATR)｜持仓13日 < 阈值180日的一半"
+      "detail": "止损贴近(距 0.6×ATR)｜未破止损｜TP1 过远(距18.1×ATR)｜持仓14日 < 阈值180日的一半"
      }
     },
     "divergence": {
@@ -1820,16 +1821,16 @@
       "detail": "周线强力系统 蓝 → 0分"
      },
      "d_impulse": {
-      "score": 20.0,
-      "detail": "日线强力系统 蓝 → 20分"
+      "score": 0.0,
+      "detail": "日线强力系统 红 → 0分"
      },
      "price_value": {
-      "score": 10.0,
-      "detail": "价格处于EMA13~26区间内 10分"
+      "score": 20.0,
+      "detail": "价格低于EMA13~26区间 20分"
      },
      "false_break": {
-      "score": 10.0,
-      "detail": "已发生冲高回落(假突破) 10分"
+      "score": 0.0,
+      "detail": "无假突破结构 0分"
      },
      "divergence_ok": {
       "score": 10.0,
@@ -1866,51 +1867,50 @@
    "status": "分批建仓",
    "advice": "长线价值浮现, 适合分批布局, 留好加仓余地",
    "signals": [
-    "价格分位8%(窗口252日) → 35分",
-    "距52周低点0.671 +11.9% → 18.7分",
+    "价格分位6%(窗口252日) → 35分",
+    "距52周低点0.671 +9.8% → 20分",
     "⚠卖出纪律: 跌破年线MA250且3日未收回",
     "ETF 不适用",
-    "止损贴近(距 0.6×ATR)｜未破止损｜TP1 过远(距17.5×ATR)｜持仓13日 < 阈值180日的一半",
+    "止损贴近(距 0.6×ATR)｜未破止损｜TP1 过远(距18.1×ATR)｜持仓14日 < 阈值180日的一半",
     "吊灯止损线0.71(10日最高−3×ATR)",
-    "建议止损0.73(依据:MA60)",
+    "建议止损0.71(依据:MA60)",
     "止盈第一目标1.41, 触发可减半仓"
    ],
    "hard_stop": 0.383,
    "hard_stop_hit": false,
-   "chandelier": 0.71,
-   "stop_price": 0.728,
+   "chandelier": 0.711,
+   "stop_price": 0.715,
    "stop_method": "MA60",
-   "stop_distance_atr": 0.6,
+   "stop_distance_atr": 0.59,
    "stop_distance_pct": 3.0,
    "stop_breached": false,
-   "take_profit_1": 1.41,
+   "take_profit_1": 1.411,
    "take_profit_1_method": "52周高(1.49) − 2×ATR",
    "take_profit_2": 1.485,
    "take_profit_2_method": "52周高(1.49)",
-   "tp1_distance_atr": 17.48,
-   "tp2_distance_atr": 19.48,
+   "tp1_distance_atr": 18.1,
+   "tp2_distance_atr": 20.1,
    "tp1_reached": false,
    "exit_state": {
     "level": "watch",
     "text": "止损缓冲偏紧"
    },
-   "holding_days": 13,
+   "holding_days": 14,
    "time_stop_days": 180,
    "ma20": 0.736,
-   "ma60": 0.836,
-   "atr": 0.038,
-   "rsi": 48.2,
+   "ma60": 0.831,
+   "atr": 0.037,
+   "rsi": 45.8,
    "pe": null,
    "pb": null,
    "high252": 1.485,
    "low252": 0.671,
    "error": null,
-   "weight": 5.1,
-   "score_prev": 70.1,
-   "score_change": -0.9,
-   "change_reason": "↓0.9 分：位置安全垫 19.5→18.7(-0.8)",
+   "weight": 5.0,
+   "score_prev": 69.2,
+   "score_change": 1.5,
+   "change_reason": "↑1.5 分：位置安全垫 18.7→20(+1.3)",
    "spark": [
-    null,
     null,
     null,
     null,
@@ -1939,7 +1939,8 @@
     70.7,
     69.7,
     70.1,
-    69.2
+    69.2,
+    70.7
    ]
   }
  ],
@@ -1948,34 +1949,34 @@
    "code": "600900.SH",
    "name": "长江电力",
    "group": "价值",
-   "close": 30.3,
-   "chg": -0.33,
+   "close": 30.64,
+   "chg": 1.12,
    "high252": 32.25,
    "low252": 24.38,
-   "pos_in_52w": 75.2,
-   "atr": 0.564,
-   "ma20": 30.994,
-   "ma60": 29.755,
-   "volume_ratio": 1.11,
+   "pos_in_52w": 79.5,
+   "atr": 0.559,
+   "ma20": 31.03,
+   "ma60": 29.798,
+   "volume_ratio": 1.22,
    "scores": {
-    "trend": 47.6,
-    "longterm": 46.8,
-    "divergence": 20.0,
+    "trend": 50.0,
+    "longterm": 45.8,
+    "divergence": 30.0,
     "fundamental": 75.0,
     "exit": null
    },
-   "score": 47.6,
-   "lscore": 46.8,
-   "dscore": 20.0,
+   "score": 50.0,
+   "lscore": 45.8,
+   "dscore": 30.0,
    "fscore": 75.0,
    "status": "观察",
    "advice": "强度一般, 不急介入, 等确认信号",
    "signals": [
     "均线空头排列 0/15；MA20 上行 10/10",
-    "未突破20日高点32.25 0/15；RS强于沪深300 +3.0pct 10/15",
-    "量能不足(量比1.1) 0/15",
+    "未突破20日高点32.25 0/15；RS强于沪深300 +3.1pct 10/15",
+    "放量但未突破(量比1.2) 8/15",
     "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期多头区 7/7",
-    "距52周高点32.25 -6%"
+    "距52周高点32.25 -5%"
    ],
    "dims": {
     "trend": {
@@ -1985,11 +1986,11 @@
      },
      "momentum": {
       "score": 10.0,
-      "detail": "未突破20日高点32.25 0/15；RS强于沪深300 +3.0pct 10/15"
+      "detail": "未突破20日高点32.25 0/15；RS强于沪深300 +3.1pct 10/15"
      },
      "volume": {
-      "score": 5.6,
-      "detail": "量能不足(量比1.1) 0/15"
+      "score": 8.0,
+      "detail": "放量但未突破(量比1.2) 8/15"
      },
      "filter": {
       "score": 7.0,
@@ -1997,17 +1998,17 @@
      },
      "position": {
       "score": 15.0,
-      "detail": "距52周高点32.25 -6%"
+      "detail": "距52周高点32.25 -5%"
      }
     },
     "longterm": {
      "valuation": {
       "score": 0.0,
-      "detail": "PE/价格分位92%(窗口252日) → 0分"
+      "detail": "PE/价格分位94%(窗口252日) → 0分"
      },
      "cushion": {
-      "score": 10.5,
-      "detail": "距52周低点24.38 +24.3% → 10.5分"
+      "score": 9.5,
+      "detail": "距52周低点24.38 +25.7% → 9.5分"
      },
      "weekly": {
       "score": 20.0,
@@ -2024,12 +2025,12 @@
       "detail": "周线强力系统 蓝 → 0分"
      },
      "d_impulse": {
-      "score": 0.0,
-      "detail": "日线强力系统 红 → 0分"
+      "score": 20.0,
+      "detail": "日线强力系统 蓝 → 20分"
      },
      "price_value": {
-      "score": 20.0,
-      "detail": "价格低于EMA13~26区间 20分"
+      "score": 10.0,
+      "detail": "价格处于EMA13~26区间内 10分"
      },
      "false_break": {
       "score": 0.0,
@@ -2059,11 +2060,11 @@
      },
      "pe": {
       "score": 5.0,
-      "detail": "PE(TTM)22.84 → PE 15–30 +5"
+      "detail": "PE(TTM)22.96 → PE 15–30 +5"
      },
      "pb": {
       "score": 0.0,
-      "detail": "PB3.27 → PB 1.5–8 +0"
+      "detail": "PB3.28 → PB 1.5–8 +0"
      }
     }
    },
@@ -2073,34 +2074,34 @@
    "code": "601088.SH",
    "name": "中国神华",
    "group": "价值",
-   "close": 49.42,
-   "chg": -0.94,
+   "close": 50.44,
+   "chg": 2.06,
    "high252": 53.0,
    "low252": 36.72,
-   "pos_in_52w": 78.0,
-   "atr": 1.276,
-   "ma20": 50.514,
-   "ma60": 49.1,
-   "volume_ratio": 1.13,
+   "pos_in_52w": 84.3,
+   "atr": 1.275,
+   "ma20": 50.536,
+   "ma60": 49.169,
+   "volume_ratio": 1.81,
    "scores": {
-    "trend": 47.7,
-    "longterm": 37.9,
-    "divergence": 30.0,
+    "trend": 57.0,
+    "longterm": 34.1,
+    "divergence": 10.0,
     "fundamental": 70.0,
     "exit": null
    },
-   "score": 47.7,
-   "lscore": 37.9,
-   "dscore": 30.0,
+   "score": 57.0,
+   "lscore": 34.1,
+   "dscore": 10.0,
    "fscore": 70.0,
-   "status": "观察",
-   "advice": "强度一般, 不急介入, 等确认信号",
+   "status": "转强",
+   "advice": "趋势转强, 可分批跟进, 守好止损",
    "signals": [
     "均线空头排列 0/15；MA20 上行 10/10",
-    "未突破20日高点53 0/15；RS强于沪深300 +1.6pct 10/15",
-    "量能不足(量比1.1) 0/15",
+    "未突破20日高点53 0/15；RS强于沪深300 +1.5pct 10/15",
+    "突破放量(量比1.8) 15/15",
     "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期多头区 7/7",
-    "距52周高点53 -7%"
+    "距52周高点53 -5%"
    ],
    "dims": {
     "trend": {
@@ -2110,11 +2111,11 @@
      },
      "momentum": {
       "score": 10.0,
-      "detail": "未突破20日高点53 0/15；RS强于沪深300 +1.6pct 10/15"
+      "detail": "未突破20日高点53 0/15；RS强于沪深300 +1.5pct 10/15"
      },
      "volume": {
-      "score": 5.7,
-      "detail": "量能不足(量比1.1) 0/15"
+      "score": 15.0,
+      "detail": "突破放量(量比1.8) 15/15"
      },
      "filter": {
       "score": 7.0,
@@ -2122,17 +2123,17 @@
      },
      "position": {
       "score": 15.0,
-      "detail": "距52周高点53 -7%"
+      "detail": "距52周高点53 -5%"
      }
     },
     "longterm": {
      "valuation": {
-      "score": 2.0,
-      "detail": "PE/价格分位87%(窗口252日) → 2分"
+      "score": 0.0,
+      "detail": "PE/价格分位93%(窗口252日) → 0分"
      },
      "cushion": {
-      "score": 3.6,
-      "detail": "距52周低点36.72 +34.6% → 3.6分"
+      "score": 1.8,
+      "detail": "距52周低点36.72 +37.4% → 1.8分"
      },
      "weekly": {
       "score": 20.0,
@@ -2149,16 +2150,16 @@
       "detail": "周线强力系统 蓝 → 0分"
      },
      "d_impulse": {
-      "score": 0.0,
-      "detail": "日线强力系统 红 → 0分"
+      "score": 10.0,
+      "detail": "日线强力系统 绿 → 10分"
      },
      "price_value": {
-      "score": 20.0,
-      "detail": "价格低于EMA13~26区间 20分"
+      "score": 0.0,
+      "detail": "价格高于EMA13~26区间 0分"
      },
      "false_break": {
-      "score": 10.0,
-      "detail": "已发生冲高回落(假突破) 10分"
+      "score": 0.0,
+      "detail": "无假突破结构 0分"
      },
      "divergence_ok": {
       "score": 0.0,
@@ -2184,11 +2185,11 @@
      },
      "pe": {
       "score": 5.0,
-      "detail": "PE(TTM)19.92 → PE 15–30 +5"
+      "detail": "PE(TTM)20.25 → PE 15–30 +5"
      },
      "pb": {
       "score": 0.0,
-      "detail": "PB2.44 → PB 1.5–8 +0"
+      "detail": "PB2.48 → PB 1.5–8 +0"
      }
     }
    },
@@ -2198,34 +2199,34 @@
    "code": "002714.SZ",
    "name": "牧原股份",
    "group": "周期",
-   "close": 44.57,
-   "chg": 1.92,
+   "close": 44.36,
+   "chg": -0.47,
    "high252": 51.428,
    "low252": 31.81,
-   "pos_in_52w": 65.0,
-   "atr": 1.153,
-   "ma20": 44.075,
-   "ma60": 42.664,
-   "volume_ratio": 1.07,
+   "pos_in_52w": 64.0,
+   "atr": 1.169,
+   "ma20": 44.002,
+   "ma60": 42.7,
+   "volume_ratio": 1.14,
    "scores": {
-    "trend": 37.3,
-    "longterm": 24.0,
+    "trend": 32.7,
+    "longterm": 24.4,
     "divergence": 10.0,
     "fundamental": 0.0,
     "exit": null
    },
-   "score": 37.3,
-   "lscore": 24.0,
+   "score": 32.7,
+   "lscore": 24.4,
    "dscore": 10.0,
    "fscore": 0.0,
-   "status": "观察",
-   "advice": "强度一般, 不急介入, 等确认信号",
+   "status": "弱势",
+   "advice": "趋势走坏, 回避或仅保留底仓",
    "signals": [
     "均线空头排列 0/15；MA20 走平/下行 0/10",
-    "未突破20日高点46.59 0/15；RS强于沪深300 +0.6pct 10/15",
+    "未突破20日高点46.59 0/15；RS弱于沪深300 -2.6pct 5/15",
     "量能不足(量比1.1) 0/15",
     "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期多头区 7/7",
-    "距52周高点51.428 -13%"
+    "距52周高点51.428 -14%"
    ],
    "dims": {
     "trend": {
@@ -2234,11 +2235,11 @@
       "detail": "均线空头排列 0/15；MA20 走平/下行 0/10"
      },
      "momentum": {
-      "score": 10.0,
-      "detail": "未突破20日高点46.59 0/15；RS强于沪深300 +0.6pct 10/15"
+      "score": 5.0,
+      "detail": "未突破20日高点46.59 0/15；RS弱于沪深300 -2.6pct 5/15"
      },
      "volume": {
-      "score": 5.3,
+      "score": 5.7,
       "detail": "量能不足(量比1.1) 0/15"
      },
      "filter": {
@@ -2247,17 +2248,17 @@
      },
      "position": {
       "score": 15.0,
-      "detail": "距52周高点51.428 -13%"
+      "detail": "距52周高点51.428 -14%"
      }
     },
     "longterm": {
      "valuation": {
       "score": 8.0,
-      "detail": "价格分位64%(窗口252日) → 8分"
+      "detail": "价格分位63%(窗口252日) → 8分"
      },
      "cushion": {
-      "score": 0.0,
-      "detail": "距52周低点31.81 +40.1% → 0分"
+      "score": 0.4,
+      "detail": "距52周低点31.81 +39.5% → 0.4分"
      },
      "weekly": {
       "score": 16.0,
@@ -2323,34 +2324,34 @@
    "code": "601919.SH",
    "name": "中远海控",
    "group": "价值",
-   "close": 17.55,
-   "chg": -1.52,
+   "close": 17.42,
+   "chg": -0.74,
    "high252": 18.34,
    "low252": 12.65,
-   "pos_in_52w": 86.1,
-   "atr": 0.409,
-   "ma20": 17.651,
-   "ma60": 16.87,
-   "volume_ratio": 1.32,
+   "pos_in_52w": 83.8,
+   "atr": 0.411,
+   "ma20": 17.671,
+   "ma60": 16.894,
+   "volume_ratio": 2.13,
    "scores": {
-    "trend": 65.0,
-    "longterm": 27.3,
-    "divergence": 20.0,
+    "trend": 72.0,
+    "longterm": 28.0,
+    "divergence": 30.0,
     "fundamental": 70.0,
     "exit": null
    },
-   "score": 65.0,
-   "lscore": 27.3,
-   "dscore": 20.0,
+   "score": 72.0,
+   "lscore": 28.0,
+   "dscore": 30.0,
    "fscore": 70.0,
    "status": "转强",
    "advice": "趋势转强, 可分批跟进, 守好止损",
    "signals": [
     "均线多头排列 15/15；MA20 上行 10/10",
-    "未突破20日高点18.34 0/15；RS强于沪深300 +4.6pct 10/15",
-    "放量但未突破(量比1.3) 8/15",
+    "未突破20日高点18.34 0/15；RS强于沪深300 +3.0pct 10/15",
+    "突破放量(量比2.1) 15/15",
     "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期多头区 7/7",
-    "距52周高点18.34 -4%"
+    "距52周高点18.34 -5%"
    ],
    "dims": {
     "trend": {
@@ -2360,11 +2361,11 @@
      },
      "momentum": {
       "score": 10.0,
-      "detail": "未突破20日高点18.34 0/15；RS强于沪深300 +4.6pct 10/15"
+      "detail": "未突破20日高点18.34 0/15；RS强于沪深300 +3.0pct 10/15"
      },
      "volume": {
-      "score": 8.0,
-      "detail": "放量但未突破(量比1.3) 8/15"
+      "score": 15.0,
+      "detail": "突破放量(量比2.1) 15/15"
      },
      "filter": {
       "score": 7.0,
@@ -2372,17 +2373,17 @@
      },
      "position": {
       "score": 15.0,
-      "detail": "距52周高点18.34 -4%"
+      "detail": "距52周高点18.34 -5%"
      }
     },
     "longterm": {
      "valuation": {
       "score": 0.0,
-      "detail": "PE/价格分位93%(窗口252日) → 0分"
+      "detail": "PE/价格分位91%(窗口252日) → 0分"
      },
      "cushion": {
-      "score": 0.8,
-      "detail": "距52周低点12.65 +38.7% → 0.8分"
+      "score": 1.5,
+      "detail": "距52周低点12.65 +37.7% → 1.5分"
      },
      "weekly": {
       "score": 20.0,
@@ -2403,8 +2404,8 @@
       "detail": "日线强力系统 红 → 0分"
      },
      "price_value": {
-      "score": 10.0,
-      "detail": "价格处于EMA13~26区间内 10分"
+      "score": 20.0,
+      "detail": "价格低于EMA13~26区间 20分"
      },
      "false_break": {
       "score": 10.0,
@@ -2434,11 +2435,11 @@
      },
      "pe": {
       "score": 10.0,
-      "detail": "PE(TTM)7.83 → PE≤15 +10"
+      "detail": "PE(TTM)7.7 → PE≤15 +10"
      },
      "pb": {
       "score": 5.0,
-      "detail": "PB1.12 → PB<1.5 +5"
+      "detail": "PB1.1 → PB<1.5 +5"
      }
     }
    },
@@ -2448,47 +2449,47 @@
    "code": "000938.SZ",
    "name": "紫光股份",
    "group": "AI产业链",
-   "close": 26.31,
-   "chg": 1.04,
+   "close": 25.01,
+   "chg": -4.94,
    "high252": 45.8,
    "low252": 20.93,
-   "pos_in_52w": 21.6,
-   "atr": 1.347,
-   "ma20": 24.423,
-   "ma60": 26.926,
-   "volume_ratio": 1.02,
+   "pos_in_52w": 16.4,
+   "atr": 1.368,
+   "ma20": 24.416,
+   "ma60": 26.791,
+   "volume_ratio": 0.96,
    "scores": {
-    "trend": 40.1,
-    "longterm": 46.7,
-    "divergence": 10.0,
+    "trend": 22.8,
+    "longterm": 56.9,
+    "divergence": 30.0,
     "fundamental": 85.0,
     "exit": null
    },
-   "score": 40.1,
-   "lscore": 46.7,
-   "dscore": 10.0,
+   "score": 22.8,
+   "lscore": 56.9,
+   "dscore": 30.0,
    "fscore": 85.0,
-   "status": "观察",
-   "advice": "强度一般, 不急介入, 等确认信号",
+   "status": "弱势",
+   "advice": "趋势走坏, 回避或仅保留底仓",
    "signals": [
-    "均线多头排列 15/15；MA20 上行 10/10",
-    "未突破20日高点27.15 0/15；RS强于沪深300 +4.9pct 10/15",
+    "均线部分多头 8/15；MA20 走平/下行 0/10",
+    "未突破20日高点27.15 0/15；RS强于沪深300 +0.1pct 10/15",
     "量能不足(量比1.0) 0/15",
     "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期空头区 0/7",
-    "距52周高点45.8 -43%"
+    "距52周高点45.8 -45%"
    ],
    "dims": {
     "trend": {
      "structure": {
-      "score": 25.0,
-      "detail": "均线多头排列 15/15；MA20 上行 10/10"
+      "score": 8.0,
+      "detail": "均线部分多头 8/15；MA20 走平/下行 0/10"
      },
      "momentum": {
       "score": 10.0,
-      "detail": "未突破20日高点27.15 0/15；RS强于沪深300 +4.9pct 10/15"
+      "detail": "未突破20日高点27.15 0/15；RS强于沪深300 +0.1pct 10/15"
      },
      "volume": {
-      "score": 5.1,
+      "score": 4.8,
       "detail": "量能不足(量比1.0) 0/15"
      },
      "filter": {
@@ -2497,21 +2498,21 @@
      },
      "position": {
       "score": 0.0,
-      "detail": "距52周高点45.8 -43%"
+      "detail": "距52周高点45.8 -45%"
      }
     },
     "longterm": {
      "valuation": {
-      "score": 16.0,
-      "detail": "PE/价格分位47%(窗口252日) → 16分"
+      "score": 26.0,
+      "detail": "PE/价格分位21%(窗口252日) → 26分"
      },
      "cushion": {
-      "score": 9.5,
-      "detail": "距52周低点20.93 +25.7% → 9.5分"
+      "score": 13.7,
+      "detail": "距52周低点20.93 +19.5% → 13.7分"
      },
      "weekly": {
-      "score": 4.0,
-      "detail": "⚠卖出纪律: 跌破年线MA250且3日未收回；年线上行 +4"
+      "score": 0.0,
+      "detail": "⚠卖出纪律: 跌破年线MA250且3日未收回"
      },
      "quality": {
       "score": 17.2,
@@ -2525,11 +2526,11 @@
      },
      "d_impulse": {
       "score": 0.0,
-      "detail": "日线强力系统 蓝 → 0分"
+      "detail": "日线强力系统 红 → 0分"
      },
      "price_value": {
-      "score": 0.0,
-      "detail": "价格高于EMA13~26区间 0分"
+      "score": 20.0,
+      "detail": "价格低于EMA13~26区间 20分"
      },
      "false_break": {
       "score": 10.0,
@@ -2559,11 +2560,11 @@
      },
      "pe": {
       "score": 5.0,
-      "detail": "PE(TTM)23.88 → PE 15–30 +5"
+      "detail": "PE(TTM)23.42 → PE 15–30 +5"
      },
      "pb": {
       "score": 0.0,
-      "detail": "PB3.94 → PB 1.5–8 +0"
+      "detail": "PB3.87 → PB 1.5–8 +0"
      }
     }
    },
@@ -2573,34 +2574,34 @@
    "code": "301183.SZ",
    "name": "东田微",
    "group": "AI产业链",
-   "close": 134.48,
-   "chg": 0.3,
+   "close": 129.9,
+   "chg": -3.41,
    "high252": 319.99,
-   "low252": 95.83,
-   "pos_in_52w": 17.2,
-   "atr": 12.706,
-   "ma20": 132.635,
-   "ma60": 196.257,
-   "volume_ratio": 0.97,
+   "low252": 106.53,
+   "pos_in_52w": 10.9,
+   "atr": 12.574,
+   "ma20": 131.911,
+   "ma60": 194.499,
+   "volume_ratio": 0.96,
    "scores": {
-    "trend": 12.8,
-    "longterm": 62.6,
+    "trend": 14.8,
+    "longterm": 74.6,
     "divergence": 30.0,
     "fundamental": 75.0,
     "exit": null
    },
-   "score": 12.8,
-   "lscore": 62.6,
+   "score": 14.8,
+   "lscore": 74.6,
    "dscore": 30.0,
    "fscore": 75.0,
    "status": "弱势",
    "advice": "趋势走坏, 回避或仅保留底仓",
    "signals": [
     "均线部分多头 8/15；MA20 走平/下行 0/10",
-    "未突破20日高点161.77 0/15；RS弱于沪深300 -15.0pct 0/15",
+    "未突破20日高点159.84 0/15；RS弱于沪深300 -9.4pct 2/15",
     "量能不足(量比1.0) 0/15",
     "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期空头区 0/7",
-    "距52周高点319.99 -58%"
+    "距52周高点319.99 -59%"
    ],
    "dims": {
     "trend": {
@@ -2609,8 +2610,8 @@
       "detail": "均线部分多头 8/15；MA20 走平/下行 0/10"
      },
      "momentum": {
-      "score": 0.0,
-      "detail": "未突破20日高点161.77 0/15；RS弱于沪深300 -15.0pct 0/15"
+      "score": 2.0,
+      "detail": "未突破20日高点159.84 0/15；RS弱于沪深300 -9.4pct 2/15"
      },
      "volume": {
       "score": 4.8,
@@ -2622,17 +2623,17 @@
      },
      "position": {
       "score": 0.0,
-      "detail": "距52周高点319.99 -58%"
+      "detail": "距52周高点319.99 -59%"
      }
     },
     "longterm": {
      "valuation": {
       "score": 35.0,
-      "detail": "PE/价格分位7%(窗口252日) → 35分"
+      "detail": "PE/价格分位6%(窗口252日) → 35分"
      },
      "cushion": {
-      "score": 0.0,
-      "detail": "距52周低点95.83 +40.3% → 0分"
+      "score": 12.0,
+      "detail": "距52周低点106.53 +21.9% → 12.0分"
      },
      "weekly": {
       "score": 4.0,
@@ -2684,11 +2685,11 @@
      },
      "pe": {
       "score": 0.0,
-      "detail": "PE(TTM)56.7 → PE 30–80 +0"
+      "detail": "PE(TTM)57.54 → PE 30–80 +0"
      },
      "pb": {
       "score": -5.0,
-      "detail": "PB9.23 → PB>8 −5"
+      "detail": "PB9.37 → PB>8 −5"
      }
     }
    },
@@ -2698,47 +2699,47 @@
    "code": "603259.SH",
    "name": "药明康德",
    "group": "周期",
-   "close": 147.18,
-   "chg": -1.66,
+   "close": 148.12,
+   "chg": 0.64,
    "high252": 173.09,
    "low252": 85.001,
-   "pos_in_52w": 70.6,
-   "atr": 6.217,
-   "ma20": 148.249,
-   "ma60": 151.242,
-   "volume_ratio": 1.08,
+   "pos_in_52w": 71.7,
+   "atr": 6.022,
+   "ma20": 148.339,
+   "ma60": 151.136,
+   "volume_ratio": 1.12,
    "scores": {
-    "trend": 40.4,
+    "trend": 55.6,
     "longterm": 42.0,
     "divergence": 30.0,
     "fundamental": 85.0,
     "exit": null
    },
-   "score": 40.4,
+   "score": 55.6,
    "lscore": 42.0,
    "dscore": 30.0,
    "fscore": 85.0,
-   "status": "观察",
-   "advice": "强度一般, 不急介入, 等确认信号",
+   "status": "转强",
+   "advice": "趋势转强, 可分批跟进, 守好止损",
    "signals": [
-    "均线部分多头 8/15；MA20 走平/下行 0/10",
-    "未突破20日高点158.85 0/15；RS弱于沪深300 -1.4pct 5/15",
+    "均线部分多头 8/15；MA20 上行 10/10",
+    "未突破20日高点158.85 0/15；RS强于沪深300 +1.9pct 10/15",
     "量能不足(量比1.1) 0/15",
     "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期多头区 7/7",
-    "距52周高点173.09 -15%"
+    "距52周高点173.09 -14%"
    ],
    "dims": {
     "trend": {
      "structure": {
-      "score": 8.0,
-      "detail": "均线部分多头 8/15；MA20 走平/下行 0/10"
+      "score": 18.0,
+      "detail": "均线部分多头 8/15；MA20 上行 10/10"
      },
      "momentum": {
-      "score": 5.0,
-      "detail": "未突破20日高点158.85 0/15；RS弱于沪深300 -1.4pct 5/15"
+      "score": 10.0,
+      "detail": "未突破20日高点158.85 0/15；RS强于沪深300 +1.9pct 10/15"
      },
      "volume": {
-      "score": 5.4,
+      "score": 5.6,
       "detail": "量能不足(量比1.1) 0/15"
      },
      "filter": {
@@ -2747,17 +2748,17 @@
      },
      "position": {
       "score": 15.0,
-      "detail": "距52周高点173.09 -15%"
+      "detail": "距52周高点173.09 -14%"
      }
     },
     "longterm": {
      "valuation": {
       "score": 5.0,
-      "detail": "PE/价格分位75%(窗口252日) → 5分"
+      "detail": "PE/价格分位76%(窗口252日) → 5分"
      },
      "cushion": {
       "score": 0.0,
-      "detail": "距52周低点85.001 +73.2% → 0分"
+      "detail": "距52周低点85.001 +74.3% → 0分"
      },
      "weekly": {
       "score": 12.0,
@@ -2771,7 +2772,7 @@
     "divergence": {
      "w_impulse": {
       "score": 0.0,
-      "detail": "周线强力系统 红 → 0分"
+      "detail": "周线强力系统 蓝 → 0分"
      },
      "d_impulse": {
       "score": 0.0,
@@ -2809,11 +2810,11 @@
      },
      "pe": {
       "score": 5.0,
-      "detail": "PE(TTM)16.88 → PE 15–30 +5"
+      "detail": "PE(TTM)16.98 → PE 15–30 +5"
      },
      "pb": {
       "score": 0.0,
-      "detail": "PB4.61 → PB 1.5–8 +0"
+      "detail": "PB4.64 → PB 1.5–8 +0"
      }
     }
    },
@@ -2823,34 +2824,34 @@
    "code": "00100.HK",
    "name": "MINIMAX-W",
    "group": "AI产业链",
-   "close": 186.4,
-   "chg": 5.31,
+   "close": 227.6,
+   "chg": 22.1,
    "high252": 1330.0,
    "low252": 86.8,
-   "pos_in_52w": 8.0,
-   "atr": 20.312,
-   "ma20": 128.037,
-   "ma60": 182.373,
-   "volume_ratio": 0.62,
+   "pos_in_52w": 11.3,
+   "atr": 22.654,
+   "ma20": 131.797,
+   "ma60": 182.199,
+   "volume_ratio": 1.26,
    "scores": {
-    "trend": 43.1,
-    "longterm": 50.7,
-    "divergence": 30.0,
+    "trend": 56.0,
+    "longterm": 45.3,
+    "divergence": 50.0,
     "fundamental": 50.0,
     "exit": null
    },
-   "score": 43.1,
-   "lscore": 50.7,
-   "dscore": 30.0,
+   "score": 56.0,
+   "lscore": 45.3,
+   "dscore": 50.0,
    "fscore": 50.0,
-   "status": "观察",
-   "advice": "强度一般, 不急介入, 等确认信号",
+   "status": "转强",
+   "advice": "趋势转强, 可分批跟进, 守好止损",
    "signals": [
     "均线多头排列 15/15；MA20 上行 10/10",
-    "未突破20日高点195.8 0/15；RS强于沪深300 +13.0pct 15/15",
-    "量能不足(量比0.6) 0/15",
+    "逼近20日新高(229.2, 差距<3%) 8/15；RS强于沪深300 +50.0pct 15/15",
+    "放量但未突破(量比1.3) 8/15",
     "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期空头区 0/7",
-    "距52周高点1330 -86%"
+    "距52周高点1330 -83%"
    ],
    "dims": {
     "trend": {
@@ -2859,12 +2860,12 @@
       "detail": "均线多头排列 15/15；MA20 上行 10/10"
      },
      "momentum": {
-      "score": 15.0,
-      "detail": "未突破20日高点195.8 0/15；RS强于沪深300 +13.0pct 15/15"
+      "score": 23.0,
+      "detail": "逼近20日新高(229.2, 差距<3%) 8/15；RS强于沪深300 +50.0pct 15/15"
      },
      "volume": {
-      "score": 3.1,
-      "detail": "量能不足(量比0.6) 0/15"
+      "score": 8.0,
+      "detail": "放量但未突破(量比1.3) 8/15"
      },
      "filter": {
       "score": 0.0,
@@ -2872,17 +2873,17 @@
      },
      "position": {
       "score": 0.0,
-      "detail": "距52周高点1330 -86%"
+      "detail": "距52周高点1330 -83%"
      }
     },
     "longterm": {
      "valuation": {
-      "score": 30.0,
-      "detail": "价格分位17%(窗口252日) → 30分"
+      "score": 26.0,
+      "detail": "价格分位24%(窗口252日) → 26分"
      },
      "cushion": {
       "score": 0.0,
-      "detail": "距52周低点86.8 +114.7% → 0分"
+      "detail": "距52周低点86.8 +162.2% → 0分"
      },
      "weekly": {
       "score": 8.0,
@@ -2895,8 +2896,8 @@
     },
     "divergence": {
      "w_impulse": {
-      "score": 0.0,
-      "detail": "周线强力系统 蓝 → 0分"
+      "score": 10.0,
+      "detail": "周线强力系统 绿 → 10分"
      },
      "d_impulse": {
       "score": 10.0,
@@ -2907,8 +2908,8 @@
       "detail": "价格高于EMA13~26区间 0分"
      },
      "false_break": {
-      "score": 10.0,
-      "detail": "已发生冲高回落(假突破) 10分"
+      "score": 20.0,
+      "detail": "逼近前高, 假突破将要发生 20分"
      },
      "divergence_ok": {
       "score": 10.0,
@@ -2948,34 +2949,34 @@
    "code": "688256.SH",
    "name": "寒武纪",
    "group": "AI产业链",
-   "close": 1019.39,
-   "chg": -1.41,
+   "close": 1001.55,
+   "chg": -1.75,
    "high252": 1620.0,
    "low252": 648.658,
-   "pos_in_52w": 38.2,
-   "atr": 70.855,
-   "ma20": 992.513,
-   "ma60": 974.427,
+   "pos_in_52w": 36.3,
+   "atr": 69.321,
+   "ma20": 993.646,
+   "ma60": 973.722,
    "volume_ratio": 1.06,
    "scores": {
-    "trend": 38.3,
-    "longterm": 49.0,
-    "divergence": 10.0,
+    "trend": 33.3,
+    "longterm": 41.0,
+    "divergence": 20.0,
     "fundamental": 75.0,
     "exit": null
    },
-   "score": 38.3,
-   "lscore": 49.0,
-   "dscore": 10.0,
+   "score": 33.3,
+   "lscore": 41.0,
+   "dscore": 20.0,
    "fscore": 75.0,
-   "status": "观察",
-   "advice": "强度一般, 不急介入, 等确认信号",
+   "status": "弱势",
+   "advice": "趋势走坏, 回避或仅保留底仓",
    "signals": [
     "均线部分多头 8/15；MA20 上行 10/10",
-    "未突破20日高点1149.8 0/15；RS强于沪深300 +5.4pct 15/15",
+    "未突破20日高点1149.8 0/15；RS强于沪深300 +3.0pct 10/15",
     "量能不足(量比1.1) 0/15",
     "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期空头区 0/7",
-    "距52周高点1620 -37%"
+    "距52周高点1620 -38%"
    ],
    "dims": {
     "trend": {
@@ -2984,8 +2985,8 @@
       "detail": "均线部分多头 8/15；MA20 上行 10/10"
      },
      "momentum": {
-      "score": 15.0,
-      "detail": "未突破20日高点1149.8 0/15；RS强于沪深300 +5.4pct 15/15"
+      "score": 10.0,
+      "detail": "未突破20日高点1149.8 0/15；RS强于沪深300 +3.0pct 10/15"
      },
      "volume": {
       "score": 5.3,
@@ -2997,21 +2998,21 @@
      },
      "position": {
       "score": 0.0,
-      "detail": "距52周高点1620 -37%"
+      "detail": "距52周高点1620 -38%"
      }
     },
     "longterm": {
      "valuation": {
       "score": 12.0,
-      "detail": "PE/价格分位57%(窗口252日) → 12分"
+      "detail": "PE/价格分位54%(窗口252日) → 12分"
      },
      "cushion": {
       "score": 0.0,
-      "detail": "距52周低点648.658 +57.2% → 0分"
+      "detail": "距52周低点648.658 +54.4% → 0分"
      },
      "weekly": {
-      "score": 12.0,
-      "detail": "位于年线上方 +8；年线上行 +4"
+      "score": 4.0,
+      "detail": "⚠卖出纪律: 跌破年线MA250且3日未收回；年线上行 +4"
      },
      "quality": {
       "score": 25.0,
@@ -3025,11 +3026,11 @@
      },
      "d_impulse": {
       "score": 0.0,
-      "detail": "日线强力系统 蓝 → 0分"
+      "detail": "日线强力系统 红 → 0分"
      },
      "price_value": {
-      "score": 0.0,
-      "detail": "价格高于EMA13~26区间 0分"
+      "score": 10.0,
+      "detail": "价格处于EMA13~26区间内 10分"
      },
      "false_break": {
       "score": 0.0,
@@ -3059,11 +3060,11 @@
      },
      "pe": {
       "score": -5.0,
-      "detail": "PE(TTM)149.16 → PE>80 −5"
+      "detail": "PE(TTM)151.07 → PE>80 −5"
      },
      "pb": {
       "score": -5.0,
-      "detail": "PB41.12 → PB>8 −5"
+      "detail": "PB41.65 → PB>8 −5"
      }
     }
    },
@@ -3073,48 +3074,48 @@
    "code": "02513.HK",
    "name": "智谱",
    "group": "AI产业链",
-   "close": 396.4,
-   "chg": 3.99,
+   "close": 417.4,
+   "chg": 5.3,
    "high252": 2980.0,
    "low252": 116.1,
-   "pos_in_52w": 9.8,
-   "atr": 51.019,
-   "ma20": 350.89,
-   "ma60": 502.763,
-   "volume_ratio": 0.7,
+   "pos_in_52w": 10.5,
+   "atr": 51.546,
+   "ma20": 351.34,
+   "ma60": 497.72,
+   "volume_ratio": 0.95,
    "scores": {
-    "trend": 18.5,
-    "longterm": 40.0,
-    "divergence": 10.0,
+    "trend": 47.8,
+    "longterm": 34.7,
+    "divergence": 30.0,
     "fundamental": 50.0,
     "exit": null
    },
-   "score": 18.5,
-   "lscore": 40.0,
-   "dscore": 10.0,
+   "score": 47.8,
+   "lscore": 34.7,
+   "dscore": 30.0,
    "fscore": 50.0,
-   "status": "弱势",
-   "advice": "趋势走坏, 回避或仅保留底仓",
+   "status": "观察",
+   "advice": "强度一般, 不急介入, 等确认信号",
    "signals": [
-    "均线多头排列 15/15；MA20 走平/下行 0/10",
-    "未突破20日高点469.6 0/15；RS弱于沪深300 -12.0pct 0/15",
-    "量能不足(量比0.7) 0/15",
+    "均线多头排列 15/15；MA20 上行 10/10",
+    "逼近20日新高(426.6, 差距<3%) 8/15；RS强于沪深300 +2.9pct 10/15",
+    "量能不足(量比0.9) 0/15",
     "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期空头区 0/7",
-    "距52周高点2980 -87%"
+    "距52周高点2980 -86%"
    ],
    "dims": {
     "trend": {
      "structure": {
-      "score": 15.0,
-      "detail": "均线多头排列 15/15；MA20 走平/下行 0/10"
+      "score": 25.0,
+      "detail": "均线多头排列 15/15；MA20 上行 10/10"
      },
      "momentum": {
-      "score": 0.0,
-      "detail": "未突破20日高点469.6 0/15；RS弱于沪深300 -12.0pct 0/15"
+      "score": 18.0,
+      "detail": "逼近20日新高(426.6, 差距<3%) 8/15；RS强于沪深300 +2.9pct 10/15"
      },
      "volume": {
-      "score": 3.5,
-      "detail": "量能不足(量比0.7) 0/15"
+      "score": 4.8,
+      "detail": "量能不足(量比0.9) 0/15"
      },
      "filter": {
       "score": 0.0,
@@ -3122,17 +3123,17 @@
      },
      "position": {
       "score": 0.0,
-      "detail": "距52周高点2980 -87%"
+      "detail": "距52周高点2980 -86%"
      }
     },
     "longterm": {
      "valuation": {
-      "score": 30.0,
-      "detail": "价格分位19%(窗口252日) → 30分"
+      "score": 26.0,
+      "detail": "价格分位20%(窗口252日) → 26分"
      },
      "cushion": {
       "score": 0.0,
-      "detail": "距52周低点116.1 +241.4% → 0分"
+      "detail": "距52周低点116.1 +259.5% → 0分"
      },
      "weekly": {
       "score": 0.0,
@@ -3157,8 +3158,8 @@
       "detail": "价格高于EMA13~26区间 0分"
      },
      "false_break": {
-      "score": 0.0,
-      "detail": "无假突破结构 0分"
+      "score": 20.0,
+      "detail": "逼近前高, 假突破将要发生 20分"
      },
      "divergence_ok": {
       "score": 0.0,
@@ -3198,34 +3199,34 @@
    "code": "01810.HK",
    "name": "小米集团-W",
    "group": "周期",
-   "close": 24.28,
-   "chg": -1.54,
+   "close": 24.1,
+   "chg": -0.74,
    "high252": 43.6,
    "low252": 21.3,
-   "pos_in_52w": 13.4,
-   "atr": 1.191,
-   "ma20": 26.615,
-   "ma60": 26.685,
-   "volume_ratio": 0.48,
+   "pos_in_52w": 12.6,
+   "atr": 1.146,
+   "ma20": 26.377,
+   "ma60": 26.65,
+   "volume_ratio": 0.69,
    "scores": {
-    "trend": 2.4,
-    "longterm": 80.4,
+    "trend": 3.4,
+    "longterm": 81.2,
     "divergence": 20.0,
     "fundamental": 60.0,
     "exit": null
    },
-   "score": 2.4,
-   "lscore": 80.4,
+   "score": 3.4,
+   "lscore": 81.2,
    "dscore": 20.0,
    "fscore": 60.0,
    "status": "弱势",
    "advice": "趋势走坏, 回避或仅保留底仓",
    "signals": [
     "均线空头排列 0/15；MA20 走平/下行 0/10",
-    "未突破20日高点30.52 0/15；RS弱于沪深300 -18.3pct 0/15",
-    "量能不足(量比0.5) 0/15",
+    "未突破20日高点30.52 0/15；RS弱于沪深300 -15.8pct 0/15",
+    "量能不足(量比0.7) 0/15",
     "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期空头区 0/7",
-    "距52周高点43.6 -44%"
+    "距52周高点43.6 -45%"
    ],
    "dims": {
     "trend": {
@@ -3235,11 +3236,11 @@
      },
      "momentum": {
       "score": 0.0,
-      "detail": "未突破20日高点30.52 0/15；RS弱于沪深300 -18.3pct 0/15"
+      "detail": "未突破20日高点30.52 0/15；RS弱于沪深300 -15.8pct 0/15"
      },
      "volume": {
-      "score": 2.4,
-      "detail": "量能不足(量比0.5) 0/15"
+      "score": 3.4,
+      "detail": "量能不足(量比0.7) 0/15"
      },
      "filter": {
       "score": 0.0,
@@ -3247,17 +3248,17 @@
      },
      "position": {
       "score": 0.0,
-      "detail": "距52周高点43.6 -44%"
+      "detail": "距52周高点43.6 -45%"
      }
     },
     "longterm": {
      "valuation": {
       "score": 35.0,
-      "detail": "PE/价格分位7%(窗口252日) → 35分"
+      "detail": "PE/价格分位6%(窗口252日) → 35分"
      },
      "cushion": {
-      "score": 17.3,
-      "detail": "距52周低点21.3 +14.0% → 17.3分"
+      "score": 17.9,
+      "detail": "距52周低点21.3 +13.1% → 17.9分"
      },
      "weekly": {
       "score": 8.0,
@@ -3309,7 +3310,7 @@
      },
      "pe": {
       "score": 10.0,
-      "detail": "PE(TTM)13.18 → PE≤15 +10"
+      "detail": "PE(TTM)13.46 → PE≤15 +10"
      },
      "pb": {
       "score": null,
@@ -3323,34 +3324,34 @@
    "code": "688981.SH",
    "name": "中芯国际A",
    "group": "AI产业链",
-   "close": 127.0,
-   "chg": -2.68,
+   "close": 119.34,
+   "chg": -6.03,
    "high252": 176.34,
    "low252": 91.2,
-   "pos_in_52w": 42.0,
-   "atr": 6.375,
-   "ma20": 124.296,
-   "ma60": 114.402,
-   "volume_ratio": 1.38,
+   "pos_in_52w": 33.1,
+   "atr": 6.485,
+   "ma20": 124.739,
+   "ma60": 114.405,
+   "volume_ratio": 1.4,
    "scores": {
-    "trend": 53.3,
-    "longterm": 39.2,
+    "trend": 43.0,
+    "longterm": 47.8,
     "divergence": 20.0,
     "fundamental": 60.0,
     "exit": null
    },
-   "score": 53.3,
-   "lscore": 39.2,
+   "score": 43.0,
+   "lscore": 47.8,
    "dscore": 20.0,
    "fscore": 60.0,
    "status": "观察",
    "advice": "强度一般, 不急介入, 等确认信号",
    "signals": [
     "均线部分多头 8/15；MA20 上行 10/10",
-    "未突破20日高点139.98 0/15；RS强于沪深300 +14.3pct 15/15",
+    "未突破20日高点139.98 0/15；RS强于沪深300 +8.7pct 15/15",
     "放量但未突破(量比1.4) 8/15",
-    "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期多头区 7/7",
-    "距52周高点176.34 -28%"
+    "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期空头区 0/7",
+    "距52周高点176.34 -32%"
    ],
    "dims": {
     "trend": {
@@ -3360,33 +3361,33 @@
      },
      "momentum": {
       "score": 15.0,
-      "detail": "未突破20日高点139.98 0/15；RS强于沪深300 +14.3pct 15/15"
+      "detail": "未突破20日高点139.98 0/15；RS强于沪深300 +8.7pct 15/15"
      },
      "volume": {
       "score": 8.0,
       "detail": "放量但未突破(量比1.4) 8/15"
      },
      "filter": {
-      "score": 7.0,
-      "detail": "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期多头区 7/7"
+      "score": 0.0,
+      "detail": "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期空头区 0/7"
      },
      "position": {
-      "score": 5.3,
-      "detail": "距52周高点176.34 -28%"
+      "score": 2.0,
+      "detail": "距52周高点176.34 -32%"
      }
     },
     "longterm": {
      "valuation": {
-      "score": 5.0,
-      "detail": "PE/价格分位71%(窗口252日) → 5分"
+      "score": 16.0,
+      "detail": "PE/价格分位46%(窗口252日) → 16分"
      },
      "cushion": {
-      "score": 0.5,
-      "detail": "距52周低点91.2 +39.3% → 0.5分"
+      "score": 6.1,
+      "detail": "距52周低点91.2 +30.9% → 6.1分"
      },
      "weekly": {
-      "score": 20.0,
-      "detail": "周线MACD多头 +8；位于年线上方 +8；年线上行 +4"
+      "score": 12.0,
+      "detail": "周线MACD多头 +8；⚠卖出纪律: 跌破年线MA250且3日未收回；年线上行 +4"
      },
      "quality": {
       "score": 13.7,
@@ -3395,20 +3396,20 @@
     },
     "divergence": {
      "w_impulse": {
-      "score": 10.0,
-      "detail": "周线强力系统 绿 → 10分"
+      "score": 0.0,
+      "detail": "周线强力系统 红 → 0分"
      },
      "d_impulse": {
       "score": 0.0,
-      "detail": "日线强力系统 蓝 → 0分"
+      "detail": "日线强力系统 红 → 0分"
      },
      "price_value": {
-      "score": 0.0,
-      "detail": "价格高于EMA13~26区间 0分"
+      "score": 20.0,
+      "detail": "价格低于EMA13~26区间 20分"
      },
      "false_break": {
-      "score": 10.0,
-      "detail": "已发生冲高回落(假突破) 10分"
+      "score": 0.0,
+      "detail": "无假突破结构 0分"
      },
      "divergence_ok": {
       "score": 0.0,
@@ -3434,11 +3435,11 @@
      },
      "pe": {
       "score": -5.0,
-      "detail": "PE(TTM)124.38 → PE>80 −5"
+      "detail": "PE(TTM)119.7 → PE>80 −5"
      },
      "pb": {
       "score": 0.0,
-      "detail": "PB6.14 → PB 1.5–8 +0"
+      "detail": "PB5.91 → PB 1.5–8 +0"
      }
     }
    },
@@ -3448,32 +3449,32 @@
    "code": "515880.SH",
    "name": "通信ETF",
    "group": "AI产业链",
-   "close": 0.41,
-   "chg": 1.24,
+   "close": 0.4,
+   "chg": -1.71,
    "high252": 0.944,
    "low252": 0.354,
-   "pos_in_52w": 9.3,
+   "pos_in_52w": 8.1,
    "atr": 0.025,
-   "ma20": 0.405,
-   "ma60": 0.504,
-   "volume_ratio": 0.93,
+   "ma20": 0.404,
+   "ma60": 0.499,
+   "volume_ratio": 0.77,
    "scores": {
-    "trend": 14.6,
-    "longterm": 68.4,
+    "trend": 16.9,
+    "longterm": 70.1,
     "divergence": 30.0,
     "fundamental": 50.0,
     "exit": null
    },
-   "score": 14.6,
-   "lscore": 68.4,
+   "score": 16.9,
+   "lscore": 70.1,
    "dscore": 30.0,
    "fscore": 50.0,
    "status": "弱势",
    "advice": "趋势走坏, 回避或仅保留底仓",
    "signals": [
     "均线部分多头 8/15；MA20 走平/下行 0/10",
-    "未突破20日高点0.464 0/15；RS弱于沪深300 -7.0pct 2/15",
-    "量能不足(量比0.9) 0/15",
+    "未突破20日高点0.464 0/15；RS弱于沪深300 -3.2pct 5/15",
+    "量能不足(量比0.8) 0/15",
     "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期空头区 0/7",
     "距52周高点0.944 -57%"
    ],
@@ -3484,12 +3485,12 @@
       "detail": "均线部分多头 8/15；MA20 走平/下行 0/10"
      },
      "momentum": {
-      "score": 2.0,
-      "detail": "未突破20日高点0.464 0/15；RS弱于沪深300 -7.0pct 2/15"
+      "score": 5.0,
+      "detail": "未突破20日高点0.464 0/15；RS弱于沪深300 -3.2pct 5/15"
      },
      "volume": {
-      "score": 4.6,
-      "detail": "量能不足(量比0.9) 0/15"
+      "score": 3.9,
+      "detail": "量能不足(量比0.8) 0/15"
      },
      "filter": {
       "score": 0.0,
@@ -3503,11 +3504,11 @@
     "longterm": {
      "valuation": {
       "score": 35.0,
-      "detail": "价格分位5%(窗口252日) → 35分"
+      "detail": "价格分位4%(窗口252日) → 35分"
      },
      "cushion": {
-      "score": 16.3,
-      "detail": "距52周低点0.354 +15.5% → 16.3分"
+      "score": 17.6,
+      "detail": "距52周低点0.354 +13.6% → 17.6分"
      },
      "weekly": {
       "score": 0.0,
@@ -3573,34 +3574,34 @@
    "code": "603986.SH",
    "name": "兆易创新",
    "group": "AI产业链",
-   "close": 227.06,
-   "chg": 2.1,
+   "close": 218.44,
+   "chg": -3.8,
    "high252": 846.66,
    "low252": 194.0,
-   "pos_in_52w": 5.1,
-   "atr": 15.265,
-   "ma20": 223.122,
-   "ma60": 282.241,
-   "volume_ratio": 0.98,
+   "pos_in_52w": 3.7,
+   "atr": 15.178,
+   "ma20": 221.743,
+   "ma60": 279.538,
+   "volume_ratio": 0.76,
    "scores": {
-    "trend": 12.9,
-    "longterm": 74.3,
+    "trend": 11.8,
+    "longterm": 77.3,
     "divergence": 20.0,
     "fundamental": 95.0,
     "exit": null
    },
-   "score": 12.9,
-   "lscore": 74.3,
+   "score": 11.8,
+   "lscore": 77.3,
    "dscore": 20.0,
    "fscore": 95.0,
    "status": "弱势",
    "advice": "趋势走坏, 回避或仅保留底仓",
    "signals": [
     "均线部分多头 8/15；MA20 走平/下行 0/10",
-    "未突破20日高点264.3 0/15；RS弱于沪深300 -11.6pct 0/15",
-    "量能不足(量比1.0) 0/15",
+    "未突破20日高点259.43 0/15；RS弱于沪深300 -10.5pct 0/15",
+    "量能不足(量比0.8) 0/15",
     "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期空头区 0/7",
-    "距52周高点846.66 -73%"
+    "距52周高点846.66 -74%"
    ],
    "dims": {
     "trend": {
@@ -3610,11 +3611,11 @@
      },
      "momentum": {
       "score": 0.0,
-      "detail": "未突破20日高点264.3 0/15；RS弱于沪深300 -11.6pct 0/15"
+      "detail": "未突破20日高点259.43 0/15；RS弱于沪深300 -10.5pct 0/15"
      },
      "volume": {
-      "score": 4.9,
-      "detail": "量能不足(量比1.0) 0/15"
+      "score": 3.8,
+      "detail": "量能不足(量比0.8) 0/15"
      },
      "filter": {
       "score": 0.0,
@@ -3622,17 +3623,17 @@
      },
      "position": {
       "score": 0.0,
-      "detail": "距52周高点846.66 -73%"
+      "detail": "距52周高点846.66 -74%"
      }
     },
     "longterm": {
      "valuation": {
       "score": 30.0,
-      "detail": "PE/价格分位15%(窗口252日) → 30分"
+      "detail": "PE/价格分位10%(窗口252日) → 30分"
      },
      "cushion": {
-      "score": 15.3,
-      "detail": "距52周低点194 +17.0% → 15.3分"
+      "score": 18.3,
+      "detail": "距52周低点194 +12.6% → 18.3分"
      },
      "weekly": {
       "score": 4.0,
@@ -3684,11 +3685,11 @@
      },
      "pe": {
       "score": 10.0,
-      "detail": "PE(TTM)13.16 → PE≤15 +10"
+      "detail": "PE(TTM)13.22 → PE≤15 +10"
      },
      "pb": {
       "score": 0.0,
-      "detail": "PB1.99 → PB 1.5–8 +0"
+      "detail": "PB2 → PB 1.5–8 +0"
      }
     }
    },
@@ -3698,48 +3699,48 @@
    "code": "000725.SZ",
    "name": "京东方A",
    "group": "周期",
-   "close": 4.38,
-   "chg": 0.69,
+   "close": 4.34,
+   "chg": -0.91,
    "high252": 9.5,
    "low252": 3.764,
-   "pos_in_52w": 10.7,
-   "atr": 0.165,
-   "ma20": 4.431,
-   "ma60": 4.902,
-   "volume_ratio": 0.65,
+   "pos_in_52w": 10.0,
+   "atr": 0.159,
+   "ma20": 4.433,
+   "ma60": 4.883,
+   "volume_ratio": 0.82,
    "scores": {
-    "trend": 8.3,
-    "longterm": 43.0,
-    "divergence": 40.0,
+    "trend": 24.1,
+    "longterm": 48.7,
+    "divergence": 20.0,
     "fundamental": 75.0,
     "exit": null
    },
-   "score": 8.3,
-   "lscore": 43.0,
-   "dscore": 40.0,
+   "score": 24.1,
+   "lscore": 48.7,
+   "dscore": 20.0,
    "fscore": 75.0,
    "status": "弱势",
    "advice": "趋势走坏, 回避或仅保留底仓",
    "signals": [
-    "均线空头排列 0/15；MA20 走平/下行 0/10",
-    "未突破20日高点4.85 0/15；RS弱于沪深300 -0.0pct 5/15",
-    "量能不足(量比0.7) 0/15",
+    "均线空头排列 0/15；MA20 上行 10/10",
+    "未突破20日高点4.85 0/15；RS强于沪深300 +1.6pct 10/15",
+    "量能不足(量比0.8) 0/15",
     "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期空头区 0/7",
     "距52周高点9.5 -54%"
    ],
    "dims": {
     "trend": {
      "structure": {
-      "score": 0.0,
-      "detail": "均线空头排列 0/15；MA20 走平/下行 0/10"
+      "score": 10.0,
+      "detail": "均线空头排列 0/15；MA20 上行 10/10"
      },
      "momentum": {
-      "score": 5.0,
-      "detail": "未突破20日高点4.85 0/15；RS弱于沪深300 -0.0pct 5/15"
+      "score": 10.0,
+      "detail": "未突破20日高点4.85 0/15；RS强于沪深300 +1.6pct 10/15"
      },
      "volume": {
-      "score": 3.3,
-      "detail": "量能不足(量比0.7) 0/15"
+      "score": 4.1,
+      "detail": "量能不足(量比0.8) 0/15"
      },
      "filter": {
       "score": 0.0,
@@ -3752,12 +3753,12 @@
     },
     "longterm": {
      "valuation": {
-      "score": 16.0,
-      "detail": "PE/价格分位42%(窗口252日) → 16分"
+      "score": 21.0,
+      "detail": "PE/价格分位39%(窗口252日) → 21分"
      },
      "cushion": {
-      "score": 15.8,
-      "detail": "距52周低点3.764 +16.4% → 15.8分"
+      "score": 16.5,
+      "detail": "距52周低点3.764 +15.3% → 16.5分"
      },
      "weekly": {
       "score": 4.0,
@@ -3782,12 +3783,12 @@
       "detail": "价格低于EMA13~26区间 20分"
      },
      "false_break": {
-      "score": 10.0,
-      "detail": "已发生冲高回落(假突破) 10分"
+      "score": 0.0,
+      "detail": "无假突破结构 0分"
      },
      "divergence_ok": {
-      "score": 10.0,
-      "detail": "日线MACD柱底背离 +1"
+      "score": 0.0,
+      "detail": "无有效背离结构 0分"
      }
     },
     "fundamental": {
@@ -3809,11 +3810,11 @@
      },
      "pe": {
       "score": 5.0,
-      "detail": "PE(TTM)28.74 → PE 15–30 +5"
+      "detail": "PE(TTM)28.94 → PE 15–30 +5"
      },
      "pb": {
       "score": 5.0,
-      "detail": "PB1.22 → PB<1.5 +5"
+      "detail": "PB1.23 → PB<1.5 +5"
      }
     }
    },
@@ -3823,34 +3824,34 @@
    "code": "512930.SH",
    "name": "AI人工智能ETF",
    "group": "AI产业链",
-   "close": 0.49,
-   "chg": 0.41,
+   "close": 0.48,
+   "chg": -2.63,
    "high252": 0.807,
    "low252": 0.431,
-   "pos_in_52w": 16.8,
+   "pos_in_52w": 13.3,
    "atr": 0.022,
-   "ma20": 0.477,
-   "ma60": 0.524,
-   "volume_ratio": 0.98,
+   "ma20": 0.476,
+   "ma60": 0.522,
+   "volume_ratio": 1.02,
    "scores": {
-    "trend": 17.9,
-    "longterm": 69.2,
-    "divergence": 20.0,
+    "trend": 18.1,
+    "longterm": 71.9,
+    "divergence": 40.0,
     "fundamental": 50.0,
     "exit": null
    },
-   "score": 17.9,
-   "lscore": 69.2,
-   "dscore": 20.0,
+   "score": 18.1,
+   "lscore": 71.9,
+   "dscore": 40.0,
    "fscore": 50.0,
    "status": "弱势",
    "advice": "趋势走坏, 回避或仅保留底仓",
    "signals": [
     "均线部分多头 8/15；MA20 走平/下行 0/10",
-    "未突破20日高点0.519 0/15；RS弱于沪深300 -1.5pct 5/15",
+    "未突破20日高点0.519 0/15；RS弱于沪深300 -2.6pct 5/15",
     "量能不足(量比1.0) 0/15",
     "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期空头区 0/7",
-    "距52周高点0.807 -39%"
+    "距52周高点0.807 -40%"
    ],
    "dims": {
     "trend": {
@@ -3860,10 +3861,10 @@
      },
      "momentum": {
       "score": 5.0,
-      "detail": "未突破20日高点0.519 0/15；RS弱于沪深300 -1.5pct 5/15"
+      "detail": "未突破20日高点0.519 0/15；RS弱于沪深300 -2.6pct 5/15"
      },
      "volume": {
-      "score": 4.9,
+      "score": 5.1,
       "detail": "量能不足(量比1.0) 0/15"
      },
      "filter": {
@@ -3872,17 +3873,17 @@
      },
      "position": {
       "score": 0.0,
-      "detail": "距52周高点0.807 -39%"
+      "detail": "距52周高点0.807 -40%"
      }
     },
     "longterm": {
      "valuation": {
       "score": 35.0,
-      "detail": "价格分位8%(窗口252日) → 35分"
+      "detail": "价格分位5%(窗口252日) → 35分"
      },
      "cushion": {
-      "score": 16.9,
-      "detail": "距52周低点0.431 +14.6% → 16.9分"
+      "score": 18.9,
+      "detail": "距52周低点0.431 +11.6% → 18.9分"
      },
      "weekly": {
       "score": 0.0,
@@ -3900,11 +3901,11 @@
      },
      "d_impulse": {
       "score": 0.0,
-      "detail": "日线强力系统 蓝 → 0分"
+      "detail": "日线强力系统 红 → 0分"
      },
      "price_value": {
-      "score": 0.0,
-      "detail": "价格高于EMA13~26区间 0分"
+      "score": 20.0,
+      "detail": "价格低于EMA13~26区间 20分"
      },
      "false_break": {
       "score": 10.0,
@@ -3948,66 +3949,66 @@
    "code": "688825.SH",
    "name": "长鑫科技",
    "group": "AI产业链",
-   "close": 41.75,
-   "chg": 2.08,
+   "close": 39.77,
+   "chg": -4.74,
    "high252": 61.8,
    "low252": 32.17,
-   "pos_in_52w": 32.3,
-   "atr": 2.269,
-   "ma20": 37.898,
-   "ma60": 44.349,
-   "volume_ratio": 1.09,
+   "pos_in_52w": 25.6,
+   "atr": 2.251,
+   "ma20": 37.887,
+   "ma60": 44.059,
+   "volume_ratio": 1.53,
    "scores": {
-    "trend": 50.4,
-    "longterm": 52.8,
-    "divergence": 30.0,
+    "trend": 40.0,
+    "longterm": 65.9,
+    "divergence": 10.0,
     "fundamental": 85.0,
     "exit": null
    },
-   "score": 50.4,
-   "lscore": 52.8,
-   "dscore": 30.0,
+   "score": 40.0,
+   "lscore": 65.9,
+   "dscore": 10.0,
    "fscore": 85.0,
    "status": "观察",
    "advice": "强度一般, 不急介入, 等确认信号",
    "signals": [
-    "均线多头排列 15/15；MA20 上行 10/10",
-    "逼近20日新高(42.46, 差距<3%) 8/15；RS强于沪深300 +2.6pct 10/15",
-    "量能不足(量比1.1) 0/15",
+    "均线多头排列 15/15；MA20 走平/下行 0/10",
+    "未突破20日高点42.46 0/15；RS强于沪深300 +0.1pct 10/15",
+    "突破放量(量比1.5) 15/15",
     "沪深300空头(大盘滤网不通过) 0/8；半年线数据不足 0/7",
-    "距52周高点61.8 -32%"
+    "距52周高点61.8 -36%"
    ],
    "dims": {
     "trend": {
      "structure": {
-      "score": 25.0,
-      "detail": "均线多头排列 15/15；MA20 上行 10/10"
+      "score": 15.0,
+      "detail": "均线多头排列 15/15；MA20 走平/下行 0/10"
      },
      "momentum": {
-      "score": 18.0,
-      "detail": "逼近20日新高(42.46, 差距<3%) 8/15；RS强于沪深300 +2.6pct 10/15"
+      "score": 10.0,
+      "detail": "未突破20日高点42.46 0/15；RS强于沪深300 +0.1pct 10/15"
      },
      "volume": {
-      "score": 5.5,
-      "detail": "量能不足(量比1.1) 0/15"
+      "score": 15.0,
+      "detail": "突破放量(量比1.5) 15/15"
      },
      "filter": {
       "score": 0.0,
       "detail": "沪深300空头(大盘滤网不通过) 0/8；半年线数据不足 0/7"
      },
      "position": {
-      "score": 1.9,
-      "detail": "距52周高点61.8 -32%"
+      "score": 0.0,
+      "detail": "距52周高点61.8 -36%"
      }
     },
     "longterm": {
      "valuation": {
-      "score": 21.0,
-      "detail": "PE/价格分位31%(窗口252日) → 21分"
+      "score": 30.0,
+      "detail": "PE/价格分位18%(窗口252日) → 30分"
      },
      "cushion": {
-      "score": 6.8,
-      "detail": "距52周低点32.17 +29.8% → 6.8分"
+      "score": 10.9,
+      "detail": "距52周低点32.17 +23.6% → 10.9分"
      },
      "weekly": {
       "score": 0.0,
@@ -4024,16 +4025,16 @@
       "detail": "周线强力系统 蓝 → 0分"
      },
      "d_impulse": {
-      "score": 10.0,
-      "detail": "日线强力系统 绿 → 10分"
+      "score": 0.0,
+      "detail": "日线强力系统 蓝 → 0分"
      },
      "price_value": {
       "score": 0.0,
       "detail": "价格高于EMA13~26区间 0分"
      },
      "false_break": {
-      "score": 20.0,
-      "detail": "逼近前高, 假突破将要发生 20分"
+      "score": 10.0,
+      "detail": "已发生冲高回落(假突破) 10分"
      },
      "divergence_ok": {
       "score": 0.0,
@@ -4059,11 +4060,11 @@
      },
      "pe": {
       "score": 5.0,
-      "detail": "PE(TTM)19.75 → PE 15–30 +5"
+      "detail": "PE(TTM)19.4 → PE 15–30 +5"
      },
      "pb": {
       "score": -5.0,
-      "detail": "PB10.7 → PB>8 −5"
+      "detail": "PB10.51 → PB>8 −5"
      }
     }
    },
@@ -4073,34 +4074,34 @@
    "code": "600150.SH",
    "name": "中国船舶",
    "group": "价值",
-   "close": 36.46,
-   "chg": -0.57,
+   "close": 35.76,
+   "chg": -1.92,
    "high252": 42.59,
    "low252": 29.17,
-   "pos_in_52w": 54.3,
-   "atr": 0.845,
-   "ma20": 35.123,
-   "ma60": 36.053,
-   "volume_ratio": 0.96,
+   "pos_in_52w": 49.1,
+   "atr": 0.846,
+   "ma20": 35.206,
+   "ma60": 35.976,
+   "volume_ratio": 1.1,
    "scores": {
-    "trend": 74.8,
-    "longterm": 46.0,
-    "divergence": 40.0,
+    "trend": 66.7,
+    "longterm": 47.6,
+    "divergence": 20.0,
     "fundamental": 80.0,
     "exit": null
    },
-   "score": 74.8,
-   "lscore": 46.0,
-   "dscore": 40.0,
+   "score": 66.7,
+   "lscore": 47.6,
+   "dscore": 20.0,
    "fscore": 80.0,
    "status": "转强",
    "advice": "趋势转强, 可分批跟进, 守好止损",
    "signals": [
     "均线多头排列 15/15；MA20 上行 10/10",
-    "逼近20日新高(36.92, 差距<3%) 8/15；RS强于沪深300 +7.3pct 15/15",
-    "量能不足(量比1.0) 0/15",
+    "未突破20日高点36.92 0/15；RS强于沪深300 +5.5pct 15/15",
+    "量能不足(量比1.1) 0/15",
     "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期多头区 7/7",
-    "距52周高点42.59 -14%"
+    "距52周高点42.59 -16%"
    ],
    "dims": {
     "trend": {
@@ -4109,30 +4110,30 @@
       "detail": "均线多头排列 15/15；MA20 上行 10/10"
      },
      "momentum": {
-      "score": 23.0,
-      "detail": "逼近20日新高(36.92, 差距<3%) 8/15；RS强于沪深300 +7.3pct 15/15"
+      "score": 15.0,
+      "detail": "未突破20日高点36.92 0/15；RS强于沪深300 +5.5pct 15/15"
      },
      "volume": {
-      "score": 4.8,
-      "detail": "量能不足(量比1.0) 0/15"
+      "score": 5.5,
+      "detail": "量能不足(量比1.1) 0/15"
      },
      "filter": {
       "score": 7.0,
       "detail": "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期多头区 7/7"
      },
      "position": {
-      "score": 15.0,
-      "detail": "距52周高点42.59 -14%"
+      "score": 14.2,
+      "detail": "距52周高点42.59 -16%"
      }
     },
     "longterm": {
      "valuation": {
       "score": 5.0,
-      "detail": "PE/价格分位75%(窗口252日) → 5分"
+      "detail": "PE/价格分位72%(窗口252日) → 5分"
      },
      "cushion": {
-      "score": 10.0,
-      "detail": "距52周低点29.17 +25.0% → 10.0分"
+      "score": 11.6,
+      "detail": "距52周低点29.17 +22.6% → 11.6分"
      },
      "weekly": {
       "score": 12.0,
@@ -4149,16 +4150,16 @@
       "detail": "周线强力系统 绿 → 10分"
      },
      "d_impulse": {
-      "score": 10.0,
-      "detail": "日线强力系统 绿 → 10分"
+      "score": 0.0,
+      "detail": "日线强力系统 蓝 → 0分"
      },
      "price_value": {
       "score": 0.0,
       "detail": "价格高于EMA13~26区间 0分"
      },
      "false_break": {
-      "score": 20.0,
-      "detail": "逼近前高, 假突破将要发生 20分"
+      "score": 10.0,
+      "detail": "已发生冲高回落(假突破) 10分"
      },
      "divergence_ok": {
       "score": 0.0,
@@ -4184,11 +4185,11 @@
      },
      "pe": {
       "score": 5.0,
-      "detail": "PE(TTM)17.81 → PE 15–30 +5"
+      "detail": "PE(TTM)17.43 → PE 15–30 +5"
      },
      "pb": {
       "score": 0.0,
-      "detail": "PB1.79 → PB 1.5–8 +0"
+      "detail": "PB1.75 → PB 1.5–8 +0"
      }
     }
    },
@@ -4198,34 +4199,34 @@
    "code": "300750.SZ",
    "name": "宁德时代",
    "group": "价值",
-   "close": 202.12,
-   "chg": 1.27,
+   "close": 206.34,
+   "chg": 2.09,
    "high252": 467.348,
    "low252": 197.66,
-   "pos_in_52w": 1.7,
-   "atr": 8.767,
-   "ma20": 219.019,
-   "ma60": 255.132,
-   "volume_ratio": 1.08,
+   "pos_in_52w": 3.2,
+   "atr": 8.832,
+   "ma20": 217.451,
+   "ma60": 252.937,
+   "volume_ratio": 1.27,
    "scores": {
-    "trend": 5.4,
+    "trend": 8.0,
     "longterm": 77.7,
-    "divergence": 60.0,
+    "divergence": 30.0,
     "fundamental": 90.0,
     "exit": null
    },
-   "score": 5.4,
+   "score": 8.0,
    "lscore": 77.7,
-   "dscore": 60.0,
+   "dscore": 30.0,
    "fscore": 90.0,
    "status": "弱势",
    "advice": "趋势走坏, 回避或仅保留底仓",
    "signals": [
     "均线空头排列 0/15；MA20 走平/下行 0/10",
-    "未突破20日高点243.24 0/15；RS弱于沪深300 -15.1pct 0/15",
-    "量能不足(量比1.1) 0/15",
+    "未突破20日高点243.24 0/15；RS弱于沪深300 -12.5pct 0/15",
+    "放量但未突破(量比1.3) 8/15",
     "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期空头区 0/7",
-    "距52周高点467.348 -57%"
+    "距52周高点467.348 -56%"
    ],
    "dims": {
     "trend": {
@@ -4235,11 +4236,11 @@
      },
      "momentum": {
       "score": 0.0,
-      "detail": "未突破20日高点243.24 0/15；RS弱于沪深300 -15.1pct 0/15"
+      "detail": "未突破20日高点243.24 0/15；RS弱于沪深300 -12.5pct 0/15"
      },
      "volume": {
-      "score": 5.4,
-      "detail": "量能不足(量比1.1) 0/15"
+      "score": 8.0,
+      "detail": "放量但未突破(量比1.3) 8/15"
      },
      "filter": {
       "score": 0.0,
@@ -4247,17 +4248,17 @@
      },
      "position": {
       "score": 0.0,
-      "detail": "距52周高点467.348 -57%"
+      "detail": "距52周高点467.348 -56%"
      }
     },
     "longterm": {
      "valuation": {
       "score": 35.0,
-      "detail": "PE/价格分位1%(窗口252日) → 35分"
+      "detail": "PE/价格分位2%(窗口252日) → 35分"
      },
      "cushion": {
       "score": 20.0,
-      "detail": "距52周低点197.66 +2.3% → 20分"
+      "detail": "距52周低点197.66 +4.4% → 20分"
      },
      "weekly": {
       "score": 0.0,
@@ -4274,8 +4275,8 @@
       "detail": "周线强力系统 蓝 → 0分"
      },
      "d_impulse": {
-      "score": 20.0,
-      "detail": "日线强力系统 蓝 → 20分"
+      "score": 0.0,
+      "detail": "日线强力系统 蓝 → 0分"
      },
      "price_value": {
       "score": 20.0,
@@ -4286,8 +4287,8 @@
       "detail": "无假突破结构 0分"
      },
      "divergence_ok": {
-      "score": 20.0,
-      "detail": "日线MACD柱底背离 +1；周线MACD柱底背离 +1"
+      "score": 10.0,
+      "detail": "日线MACD柱底背离 +1"
      }
     },
     "fundamental": {
@@ -4309,11 +4310,11 @@
      },
      "pe": {
       "score": 10.0,
-      "detail": "PE(TTM)10.49 → PE≤15 +10"
+      "detail": "PE(TTM)10.89 → PE≤15 +10"
      },
      "pb": {
       "score": 0.0,
-      "detail": "PB2.38 → PB 1.5–8 +0"
+      "detail": "PB2.47 → PB 1.5–8 +0"
      }
     }
    },
@@ -4323,32 +4324,32 @@
    "code": "300308.SZ",
    "name": "中际旭创",
    "group": "AI产业链",
-   "close": 413.55,
-   "chg": 2.23,
+   "close": 416.75,
+   "chg": 0.77,
    "high252": 1415.686,
    "low252": 377.96,
-   "pos_in_52w": 3.4,
-   "atr": 39.796,
-   "ma20": 437.3,
-   "ma60": 612.52,
-   "volume_ratio": 1.01,
+   "pos_in_52w": 3.7,
+   "atr": 39.419,
+   "ma20": 434.828,
+   "ma60": 604.65,
+   "volume_ratio": 1.22,
    "scores": {
-    "trend": 5.1,
-    "longterm": 80.0,
+    "trend": 10.0,
+    "longterm": 79.8,
     "divergence": 30.0,
     "fundamental": 90.0,
     "exit": null
    },
-   "score": 5.1,
-   "lscore": 80.0,
+   "score": 10.0,
+   "lscore": 79.8,
    "dscore": 30.0,
    "fscore": 90.0,
    "status": "弱势",
    "advice": "趋势走坏, 回避或仅保留底仓",
    "signals": [
     "均线空头排列 0/15；MA20 走平/下行 0/10",
-    "未突破20日高点542.51 0/15；RS弱于沪深300 -18.1pct 0/15",
-    "量能不足(量比1.0) 0/15",
+    "未突破20日高点542.51 0/15；RS弱于沪深300 -9.9pct 2/15",
+    "放量但未突破(量比1.2) 8/15",
     "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期空头区 0/7",
     "距52周高点1415.69 -71%"
    ],
@@ -4359,12 +4360,12 @@
       "detail": "均线空头排列 0/15；MA20 走平/下行 0/10"
      },
      "momentum": {
-      "score": 0.0,
-      "detail": "未突破20日高点542.51 0/15；RS弱于沪深300 -18.1pct 0/15"
+      "score": 2.0,
+      "detail": "未突破20日高点542.51 0/15；RS弱于沪深300 -9.9pct 2/15"
      },
      "volume": {
-      "score": 5.1,
-      "detail": "量能不足(量比1.0) 0/15"
+      "score": 8.0,
+      "detail": "放量但未突破(量比1.2) 8/15"
      },
      "filter": {
       "score": 0.0,
@@ -4378,11 +4379,11 @@
     "longterm": {
      "valuation": {
       "score": 35.0,
-      "detail": "PE/价格分位3%(窗口252日) → 35分"
+      "detail": "PE/价格分位4%(窗口252日) → 35分"
      },
      "cushion": {
-      "score": 20.0,
-      "detail": "距52周低点377.96 +9.4% → 20分"
+      "score": 19.8,
+      "detail": "距52周低点377.96 +10.3% → 19.8分"
      },
      "weekly": {
       "score": 0.0,
@@ -4434,11 +4435,11 @@
      },
      "pe": {
       "score": 5.0,
-      "detail": "PE(TTM)17.65 → PE 15–30 +5"
+      "detail": "PE(TTM)18.86 → PE 15–30 +5"
      },
      "pb": {
       "score": 0.0,
-      "detail": "PB5.12 → PB 1.5–8 +0"
+      "detail": "PB5.47 → PB 1.5–8 +0"
      }
     }
    },
@@ -4448,32 +4449,32 @@
    "code": "01024.HK",
    "name": "快手-W",
    "group": "AI产业链",
-   "close": 20.98,
-   "chg": 1.75,
+   "close": 21.34,
+   "chg": 1.72,
    "high252": 84.51,
    "low252": 19.33,
-   "pos_in_52w": 2.5,
-   "atr": 1.073,
-   "ma20": 21.502,
-   "ma60": 26.499,
-   "volume_ratio": 0.55,
+   "pos_in_52w": 3.1,
+   "atr": 1.074,
+   "ma20": 21.273,
+   "ma60": 26.36,
+   "volume_ratio": 1.72,
    "scores": {
-    "trend": 2.7,
-    "longterm": 73.3,
+    "trend": 15.0,
+    "longterm": 72.9,
     "divergence": 20.0,
     "fundamental": 60.0,
     "exit": null
    },
-   "score": 2.7,
-   "lscore": 73.3,
+   "score": 15.0,
+   "lscore": 72.9,
    "dscore": 20.0,
    "fscore": 60.0,
    "status": "弱势",
    "advice": "趋势走坏, 回避或仅保留底仓",
    "signals": [
     "均线空头排列 0/15；MA20 走平/下行 0/10",
-    "未突破20日高点27 0/15；RS弱于沪深300 -22.0pct 0/15",
-    "量能不足(量比0.5) 0/15",
+    "未突破20日高点26.04 0/15；RS弱于沪深300 -17.0pct 0/15",
+    "突破放量(量比1.7) 15/15",
     "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期空头区 0/7",
     "距52周高点84.51 -75%"
    ],
@@ -4485,11 +4486,11 @@
      },
      "momentum": {
       "score": 0.0,
-      "detail": "未突破20日高点27 0/15；RS弱于沪深300 -22.0pct 0/15"
+      "detail": "未突破20日高点26.04 0/15；RS弱于沪深300 -17.0pct 0/15"
      },
      "volume": {
-      "score": 2.7,
-      "detail": "量能不足(量比0.5) 0/15"
+      "score": 15.0,
+      "detail": "突破放量(量比1.7) 15/15"
      },
      "filter": {
       "score": 0.0,
@@ -4506,8 +4507,8 @@
       "detail": "PE/价格分位6%(窗口252日) → 35分"
      },
      "cushion": {
-      "score": 20.0,
-      "detail": "距52周低点19.33 +8.5% → 20分"
+      "score": 19.7,
+      "detail": "距52周低点19.33 +10.4% → 19.7分"
      },
      "weekly": {
       "score": 0.0,
@@ -4524,12 +4525,12 @@
       "detail": "周线强力系统 蓝 → 0分"
      },
      "d_impulse": {
-      "score": 0.0,
-      "detail": "日线强力系统 蓝 → 0分"
+      "score": 10.0,
+      "detail": "日线强力系统 绿 → 10分"
      },
      "price_value": {
-      "score": 20.0,
-      "detail": "价格低于EMA13~26区间 20分"
+      "score": 10.0,
+      "detail": "价格处于EMA13~26区间内 10分"
      },
      "false_break": {
       "score": 0.0,
@@ -4559,7 +4560,7 @@
      },
      "pe": {
       "score": 10.0,
-      "detail": "PE(TTM)4.28 → PE≤15 +10"
+      "detail": "PE(TTM)4.45 → PE≤15 +10"
      },
      "pb": {
       "score": null,
@@ -4573,48 +4574,48 @@
    "code": "09988.HK",
    "name": "阿里巴巴-W",
    "group": "价值",
-   "close": 85.3,
-   "chg": -0.58,
+   "close": 84.4,
+   "chg": -1.06,
    "high252": 173.173,
    "low252": 79.5,
-   "pos_in_52w": 6.2,
-   "atr": 3.519,
-   "ma20": 85.35,
-   "ma60": 98.074,
-   "volume_ratio": 0.84,
+   "pos_in_52w": 5.2,
+   "atr": 3.467,
+   "ma20": 85.042,
+   "ma60": 97.711,
+   "volume_ratio": 1.12,
    "scores": {
-    "trend": 6.2,
+    "trend": 15.6,
     "longterm": 73.3,
     "divergence": 50.0,
     "fundamental": 60.0,
     "exit": null
    },
-   "score": 6.2,
+   "score": 15.6,
    "lscore": 73.3,
    "dscore": 50.0,
    "fscore": 60.0,
    "status": "弱势",
    "advice": "趋势走坏, 回避或仅保留底仓",
    "signals": [
-    "均线空头排列 0/15；MA20 走平/下行 0/10",
-    "未突破20日高点94.45 0/15；RS弱于沪深300 -8.4pct 2/15",
-    "量能不足(量比0.8) 0/15",
+    "均线部分多头 8/15；MA20 走平/下行 0/10",
+    "未突破20日高点92.1 0/15；RS弱于沪深300 -6.1pct 2/15",
+    "量能不足(量比1.1) 0/15",
     "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期空头区 0/7",
     "距52周高点173.173 -51%"
    ],
    "dims": {
     "trend": {
      "structure": {
-      "score": 0.0,
-      "detail": "均线空头排列 0/15；MA20 走平/下行 0/10"
+      "score": 8.0,
+      "detail": "均线部分多头 8/15；MA20 走平/下行 0/10"
      },
      "momentum": {
       "score": 2.0,
-      "detail": "未突破20日高点94.45 0/15；RS弱于沪深300 -8.4pct 2/15"
+      "detail": "未突破20日高点92.1 0/15；RS弱于沪深300 -6.1pct 2/15"
      },
      "volume": {
-      "score": 4.2,
-      "detail": "量能不足(量比0.8) 0/15"
+      "score": 5.6,
+      "detail": "量能不足(量比1.1) 0/15"
      },
      "filter": {
       "score": 0.0,
@@ -4628,11 +4629,11 @@
     "longterm": {
      "valuation": {
       "score": 35.0,
-      "detail": "PE/价格分位4%(窗口252日) → 35分"
+      "detail": "PE/价格分位3%(窗口252日) → 35分"
      },
      "cushion": {
       "score": 20.0,
-      "detail": "距52周低点79.5 +7.3% → 20分"
+      "detail": "距52周低点79.5 +6.2% → 20分"
      },
      "weekly": {
       "score": 0.0,
@@ -4650,7 +4651,7 @@
      },
      "d_impulse": {
       "score": 0.0,
-      "detail": "日线强力系统 蓝 → 0分"
+      "detail": "日线强力系统 红 → 0分"
      },
      "price_value": {
       "score": 20.0,
@@ -4684,7 +4685,7 @@
      },
      "pe": {
       "score": 10.0,
-      "detail": "PE(TTM)14.34 → PE≤15 +10"
+      "detail": "PE(TTM)14.33 → PE≤15 +10"
      },
      "pb": {
       "score": null,
@@ -4698,31 +4699,31 @@
    "code": "601398.SH",
    "name": "工商银行",
    "group": "价值",
-   "close": 8.92,
-   "chg": 1.25,
+   "close": 8.93,
+   "chg": 0.11,
    "high252": 9.49,
    "low252": 6.53,
-   "pos_in_52w": 80.7,
-   "atr": 0.224,
-   "ma20": 9.075,
-   "ma60": 8.56,
-   "volume_ratio": 0.94,
+   "pos_in_52w": 81.1,
+   "atr": 0.218,
+   "ma20": 9.079,
+   "ma60": 8.576,
+   "volume_ratio": 0.89,
    "scores": {
-    "trend": 46.7,
-    "longterm": 34.9,
-    "divergence": 40.0,
+    "trend": 46.5,
+    "longterm": 34.8,
+    "divergence": 10.0,
     "fundamental": 85.0,
     "exit": null
    },
-   "score": 46.7,
-   "lscore": 34.9,
-   "dscore": 40.0,
+   "score": 46.5,
+   "lscore": 34.8,
+   "dscore": 10.0,
    "fscore": 85.0,
    "status": "观察",
    "advice": "强度一般, 不急介入, 等确认信号",
    "signals": [
     "均线空头排列 0/15；MA20 上行 10/10",
-    "未突破20日高点9.49 0/15；RS强于沪深300 +3.3pct 10/15",
+    "未突破20日高点9.49 0/15；RS强于沪深300 +1.6pct 10/15",
     "量能不足(量比0.9) 0/15",
     "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期多头区 7/7",
     "距52周高点9.49 -6%"
@@ -4735,10 +4736,10 @@
      },
      "momentum": {
       "score": 10.0,
-      "detail": "未突破20日高点9.49 0/15；RS强于沪深300 +3.3pct 10/15"
+      "detail": "未突破20日高点9.49 0/15；RS强于沪深300 +1.6pct 10/15"
      },
      "volume": {
-      "score": 4.7,
+      "score": 4.5,
       "detail": "量能不足(量比0.9) 0/15"
      },
      "filter": {
@@ -4756,8 +4757,8 @@
       "detail": "PE/价格分位93%(窗口252日) → 0分"
      },
      "cushion": {
-      "score": 2.3,
-      "detail": "距52周低点6.53 +36.6% → 2.3分"
+      "score": 2.2,
+      "detail": "距52周低点6.53 +36.8% → 2.2分"
      },
      "weekly": {
       "score": 20.0,
@@ -4774,12 +4775,12 @@
       "detail": "周线强力系统 蓝 → 0分"
      },
      "d_impulse": {
-      "score": 20.0,
-      "detail": "日线强力系统 蓝 → 20分"
+      "score": 0.0,
+      "detail": "日线强力系统 蓝 → 0分"
      },
      "price_value": {
-      "score": 20.0,
-      "detail": "价格低于EMA13~26区间 20分"
+      "score": 10.0,
+      "detail": "价格处于EMA13~26区间内 10分"
      },
      "false_break": {
       "score": 0.0,
@@ -4809,11 +4810,11 @@
      },
      "pe": {
       "score": 10.0,
-      "detail": "PE(TTM)8.3 → PE≤15 +10"
+      "detail": "PE(TTM)8.28 → PE≤15 +10"
      },
      "pb": {
       "score": 5.0,
-      "detail": "PB0.8 → PB<1.5 +5"
+      "detail": "PB0.79 → PB<1.5 +5"
      }
     }
    },
@@ -4823,34 +4824,34 @@
    "code": "601777.SH",
    "name": "千里科技",
    "group": "周期",
-   "close": 5.73,
-   "chg": 0.53,
+   "close": 5.81,
+   "chg": 1.4,
    "high252": 12.9,
    "low252": 5.49,
-   "pos_in_52w": 3.2,
-   "atr": 0.293,
-   "ma20": 5.981,
-   "ma60": 7.178,
-   "volume_ratio": 0.77,
+   "pos_in_52w": 4.3,
+   "atr": 0.29,
+   "ma20": 5.92,
+   "ma60": 7.142,
+   "volume_ratio": 0.91,
    "scores": {
-    "trend": 3.8,
+    "trend": 4.5,
     "longterm": 65.2,
-    "divergence": 40.0,
+    "divergence": 60.0,
     "fundamental": 65.0,
     "exit": null
    },
-   "score": 3.8,
+   "score": 4.5,
    "lscore": 65.2,
-   "dscore": 40.0,
+   "dscore": 60.0,
    "fscore": 65.0,
    "status": "弱势",
    "advice": "趋势走坏, 回避或仅保留底仓",
    "signals": [
     "均线空头排列 0/15；MA20 走平/下行 0/10",
-    "未突破20日高点7.28 0/15；RS弱于沪深300 -15.9pct 0/15",
-    "量能不足(量比0.8) 0/15",
+    "未突破20日高点6.97 0/15；RS弱于沪深300 -16.5pct 0/15",
+    "量能不足(量比0.9) 0/15",
     "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期空头区 0/7",
-    "距52周高点12.9 -56%"
+    "距52周高点12.9 -55%"
    ],
    "dims": {
     "trend": {
@@ -4860,11 +4861,11 @@
      },
      "momentum": {
       "score": 0.0,
-      "detail": "未突破20日高点7.28 0/15；RS弱于沪深300 -15.9pct 0/15"
+      "detail": "未突破20日高点6.97 0/15；RS弱于沪深300 -16.5pct 0/15"
      },
      "volume": {
-      "score": 3.8,
-      "detail": "量能不足(量比0.8) 0/15"
+      "score": 4.5,
+      "detail": "量能不足(量比0.9) 0/15"
      },
      "filter": {
       "score": 0.0,
@@ -4872,7 +4873,7 @@
      },
      "position": {
       "score": 0.0,
-      "detail": "距52周高点12.9 -56%"
+      "detail": "距52周高点12.9 -55%"
      }
     },
     "longterm": {
@@ -4882,7 +4883,7 @@
      },
      "cushion": {
       "score": 20.0,
-      "detail": "距52周低点5.49 +4.4% → 20分"
+      "detail": "距52周低点5.49 +5.8% → 20分"
      },
      "weekly": {
       "score": 0.0,
@@ -4895,8 +4896,8 @@
     },
     "divergence": {
      "w_impulse": {
-      "score": 0.0,
-      "detail": "周线强力系统 红 → 0分"
+      "score": 20.0,
+      "detail": "周线强力系统 蓝 → 20分"
      },
      "d_impulse": {
       "score": 0.0,
@@ -4934,11 +4935,11 @@
      },
      "pe": {
       "score": -5.0,
-      "detail": "PE(TTM)236.42 → PE>80 −5"
+      "detail": "PE(TTM)243.98 → PE>80 −5"
      },
      "pb": {
       "score": 0.0,
-      "detail": "PB2.47 → PB 1.5–8 +0"
+      "detail": "PB2.55 → PB 1.5–8 +0"
      }
     }
    },
@@ -4948,48 +4949,48 @@
    "code": "300896.SZ",
    "name": "爱美客",
    "group": "周期",
-   "close": 88.48,
-   "chg": 8.82,
+   "close": 88.74,
+   "chg": 0.29,
    "high252": 157.007,
    "low252": 77.49,
-   "pos_in_52w": 13.8,
-   "atr": 3.278,
-   "ma20": 82.354,
-   "ma60": 88.871,
-   "volume_ratio": 3.58,
+   "pos_in_52w": 14.1,
+   "atr": 3.285,
+   "ma20": 82.513,
+   "ma60": 88.869,
+   "volume_ratio": 2.33,
    "scores": {
-    "trend": 43.0,
-    "longterm": 65.4,
+    "trend": 51.0,
+    "longterm": 65.2,
     "divergence": 60.0,
     "fundamental": 60.0,
     "exit": null
    },
-   "score": 43.0,
-   "lscore": 65.4,
+   "score": 51.0,
+   "lscore": 65.2,
    "dscore": 60.0,
    "fscore": 60.0,
    "status": "观察",
    "advice": "强度一般, 不急介入, 等确认信号",
    "signals": [
-    "均线空头排列 0/15；MA20 上行 10/10",
-    "逼近20日新高(90.98, 差距<3%) 8/15；RS强于沪深300 +3.6pct 10/15",
-    "突破放量(量比3.6) 15/15",
+    "均线部分多头 8/15；MA20 上行 10/10",
+    "逼近20日新高(90.98, 差距<3%) 8/15；RS强于沪深300 +4.4pct 10/15",
+    "突破放量(量比2.3) 15/15",
     "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期空头区 0/7",
-    "距52周高点157.007 -44%"
+    "距52周高点157.007 -43%"
    ],
    "dims": {
     "trend": {
      "structure": {
-      "score": 10.0,
-      "detail": "均线空头排列 0/15；MA20 上行 10/10"
+      "score": 18.0,
+      "detail": "均线部分多头 8/15；MA20 上行 10/10"
      },
      "momentum": {
       "score": 18.0,
-      "detail": "逼近20日新高(90.98, 差距<3%) 8/15；RS强于沪深300 +3.6pct 10/15"
+      "detail": "逼近20日新高(90.98, 差距<3%) 8/15；RS强于沪深300 +4.4pct 10/15"
      },
      "volume": {
       "score": 15.0,
-      "detail": "突破放量(量比3.6) 15/15"
+      "detail": "突破放量(量比2.3) 15/15"
      },
      "filter": {
       "score": 0.0,
@@ -4997,17 +4998,17 @@
      },
      "position": {
       "score": 0.0,
-      "detail": "距52周高点157.007 -44%"
+      "detail": "距52周高点157.007 -43%"
      }
     },
     "longterm": {
      "valuation": {
       "score": 30.0,
-      "detail": "PE/价格分位15%(窗口252日) → 30分"
+      "detail": "PE/价格分位17%(窗口252日) → 30分"
      },
      "cushion": {
-      "score": 17.2,
-      "detail": "距52周低点77.49 +14.2% → 17.2分"
+      "score": 17.0,
+      "detail": "距52周低点77.49 +14.5% → 17.0分"
      },
      "weekly": {
       "score": 8.0,
@@ -5059,11 +5060,11 @@
      },
      "pe": {
       "score": 5.0,
-      "detail": "PE(TTM)26.86 → PE 15–30 +5"
+      "detail": "PE(TTM)27.15 → PE 15–30 +5"
      },
      "pb": {
       "score": 0.0,
-      "detail": "PB3.39 → PB 1.5–8 +0"
+      "detail": "PB3.42 → PB 1.5–8 +0"
      }
     }
    },
@@ -5073,34 +5074,34 @@
    "code": "002050.SZ",
    "name": "三花智控",
    "group": "周期",
-   "close": 33.61,
-   "chg": 0.06,
+   "close": 33.41,
+   "chg": -0.6,
    "high252": 60.371,
    "low252": 30.12,
-   "pos_in_52w": 11.5,
-   "atr": 1.766,
-   "ma20": 33.357,
-   "ma60": 33.9,
-   "volume_ratio": 0.84,
+   "pos_in_52w": 10.9,
+   "atr": 1.74,
+   "ma20": 33.284,
+   "ma60": 33.868,
+   "volume_ratio": 0.89,
    "scores": {
-    "trend": 9.2,
-    "longterm": 70.0,
-    "divergence": 40.0,
+    "trend": 9.5,
+    "longterm": 70.5,
+    "divergence": 50.0,
     "fundamental": 55.0,
     "exit": null
    },
-   "score": 9.2,
-   "lscore": 70.0,
-   "dscore": 40.0,
+   "score": 9.5,
+   "lscore": 70.5,
+   "dscore": 50.0,
    "fscore": 55.0,
    "status": "弱势",
    "advice": "趋势走坏, 回避或仅保留底仓",
    "signals": [
     "均线空头排列 0/15；MA20 走平/下行 0/10",
-    "未突破20日高点36.63 0/15；RS弱于沪深300 -2.2pct 5/15",
-    "量能不足(量比0.8) 0/15",
+    "未突破20日高点36.63 0/15；RS弱于沪深300 -3.5pct 5/15",
+    "量能不足(量比0.9) 0/15",
     "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期空头区 0/7",
-    "距52周高点60.371 -44%"
+    "距52周高点60.371 -45%"
    ],
    "dims": {
     "trend": {
@@ -5110,11 +5111,11 @@
      },
      "momentum": {
       "score": 5.0,
-      "detail": "未突破20日高点36.63 0/15；RS弱于沪深300 -2.2pct 5/15"
+      "detail": "未突破20日高点36.63 0/15；RS弱于沪深300 -3.5pct 5/15"
      },
      "volume": {
-      "score": 4.2,
-      "detail": "量能不足(量比0.8) 0/15"
+      "score": 4.5,
+      "detail": "量能不足(量比0.9) 0/15"
      },
      "filter": {
       "score": 0.0,
@@ -5122,17 +5123,17 @@
      },
      "position": {
       "score": 0.0,
-      "detail": "距52周高点60.371 -44%"
+      "detail": "距52周高点60.371 -45%"
      }
     },
     "longterm": {
      "valuation": {
       "score": 35.0,
-      "detail": "PE/价格分位10%(窗口252日) → 35分"
+      "detail": "PE/价格分位8%(窗口252日) → 35分"
      },
      "cushion": {
-      "score": 18.9,
-      "detail": "距52周低点30.12 +11.6% → 18.9分"
+      "score": 19.4,
+      "detail": "距52周低点30.12 +10.9% → 19.4分"
      },
      "weekly": {
       "score": 8.0,
@@ -5149,12 +5150,12 @@
       "detail": "周线强力系统 蓝 → 0分"
      },
      "d_impulse": {
-      "score": 10.0,
-      "detail": "日线强力系统 绿 → 10分"
+      "score": 0.0,
+      "detail": "日线强力系统 蓝 → 0分"
      },
      "price_value": {
-      "score": 0.0,
-      "detail": "价格高于EMA13~26区间 0分"
+      "score": 20.0,
+      "detail": "价格低于EMA13~26区间 20分"
      },
      "false_break": {
       "score": 10.0,
@@ -5184,11 +5185,11 @@
      },
      "pe": {
       "score": 0.0,
-      "detail": "PE(TTM)35.72 → PE 30–80 +0"
+      "detail": "PE(TTM)36.16 → PE 30–80 +0"
      },
      "pb": {
       "score": 0.0,
-      "detail": "PB4.24 → PB 1.5–8 +0"
+      "detail": "PB4.29 → PB 1.5–8 +0"
      }
     }
    },
@@ -5199,22 +5200,22 @@
    "name": "恒生科技ETF",
    "group": "AI产业链",
    "close": 0.44,
-   "chg": 1.6,
+   "chg": -0.45,
    "high252": 0.792,
    "low252": 0.424,
-   "pos_in_52w": 5.4,
+   "pos_in_52w": 4.9,
    "atr": 0.014,
-   "ma20": 0.447,
-   "ma60": 0.493,
-   "volume_ratio": 1.14,
+   "ma20": 0.446,
+   "ma60": 0.491,
+   "volume_ratio": 1.05,
    "scores": {
-    "trend": 7.7,
+    "trend": 7.2,
     "longterm": 73.3,
     "divergence": 40.0,
     "fundamental": 50.0,
     "exit": null
    },
-   "score": 7.7,
+   "score": 7.2,
    "lscore": 73.3,
    "dscore": 40.0,
    "fscore": 50.0,
@@ -5222,7 +5223,7 @@
    "advice": "趋势走坏, 回避或仅保留底仓",
    "signals": [
     "均线空头排列 0/15；MA20 走平/下行 0/10",
-    "未突破20日高点0.492 0/15；RS弱于沪深300 -8.9pct 2/15",
+    "未突破20日高点0.483 0/15；RS弱于沪深300 -6.9pct 2/15",
     "量能不足(量比1.1) 0/15",
     "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期空头区 0/7",
     "距52周高点0.792 -44%"
@@ -5235,10 +5236,10 @@
      },
      "momentum": {
       "score": 2.0,
-      "detail": "未突破20日高点0.492 0/15；RS弱于沪深300 -8.9pct 2/15"
+      "detail": "未突破20日高点0.483 0/15；RS弱于沪深300 -6.9pct 2/15"
      },
      "volume": {
-      "score": 5.7,
+      "score": 5.2,
       "detail": "量能不足(量比1.1) 0/15"
      },
      "filter": {
@@ -5257,7 +5258,7 @@
      },
      "cushion": {
       "score": 20.0,
-      "detail": "距52周低点0.424 +4.7% → 20分"
+      "detail": "距52周低点0.424 +4.2% → 20分"
      },
      "weekly": {
       "score": 0.0,
@@ -5323,47 +5324,47 @@
    "code": "300408.SZ",
    "name": "三环集团",
    "group": "周期",
-   "close": 68.6,
-   "chg": 0.22,
+   "close": 67.2,
+   "chg": -2.04,
    "high252": 180.35,
    "low252": 40.911,
-   "pos_in_52w": 19.9,
-   "atr": 5.353,
-   "ma20": 69.79,
-   "ma60": 90.627,
-   "volume_ratio": 0.83,
+   "pos_in_52w": 18.9,
+   "atr": 5.224,
+   "ma20": 69.587,
+   "ma60": 89.785,
+   "volume_ratio": 0.78,
    "scores": {
-    "trend": 12.2,
+    "trend": 5.9,
     "longterm": 45.0,
     "divergence": 30.0,
     "fundamental": 90.0,
     "exit": null
    },
-   "score": 12.2,
+   "score": 5.9,
    "lscore": 45.0,
    "dscore": 30.0,
    "fscore": 90.0,
    "status": "弱势",
    "advice": "趋势走坏, 回避或仅保留底仓",
    "signals": [
-    "均线部分多头 8/15；MA20 走平/下行 0/10",
-    "未突破20日高点85.5 0/15；RS弱于沪深300 -11.6pct 0/15",
+    "均线空头排列 0/15；MA20 走平/下行 0/10",
+    "未突破20日高点85.5 0/15；RS弱于沪深300 -5.0pct 2/15",
     "量能不足(量比0.8) 0/15",
     "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期空头区 0/7",
-    "距52周高点180.35 -62%"
+    "距52周高点180.35 -63%"
    ],
    "dims": {
     "trend": {
      "structure": {
-      "score": 8.0,
-      "detail": "均线部分多头 8/15；MA20 走平/下行 0/10"
+      "score": 0.0,
+      "detail": "均线空头排列 0/15；MA20 走平/下行 0/10"
      },
      "momentum": {
-      "score": 0.0,
-      "detail": "未突破20日高点85.5 0/15；RS弱于沪深300 -11.6pct 0/15"
+      "score": 2.0,
+      "detail": "未突破20日高点85.5 0/15；RS弱于沪深300 -5.0pct 2/15"
      },
      "volume": {
-      "score": 4.2,
+      "score": 3.9,
       "detail": "量能不足(量比0.8) 0/15"
      },
      "filter": {
@@ -5372,17 +5373,17 @@
      },
      "position": {
       "score": 0.0,
-      "detail": "距52周高点180.35 -62%"
+      "detail": "距52周高点180.35 -63%"
      }
     },
     "longterm": {
      "valuation": {
       "score": 16.0,
-      "detail": "PE/价格分位42%(窗口252日) → 16分"
+      "detail": "PE/价格分位41%(窗口252日) → 16分"
      },
      "cushion": {
       "score": 0.0,
-      "detail": "距52周低点40.911 +67.7% → 0分"
+      "detail": "距52周低点40.911 +64.3% → 0分"
      },
      "weekly": {
       "score": 4.0,
@@ -5434,11 +5435,11 @@
      },
      "pe": {
       "score": 5.0,
-      "detail": "PE(TTM)28.9 → PE 15–30 +5"
+      "detail": "PE(TTM)29.65 → PE 15–30 +5"
      },
      "pb": {
       "score": 0.0,
-      "detail": "PB4.43 → PB 1.5–8 +0"
+      "detail": "PB4.54 → PB 1.5–8 +0"
      }
     }
    },
@@ -5448,66 +5449,66 @@
    "code": "300059.SZ",
    "name": "东方财富",
    "group": "周期",
-   "close": 18.32,
-   "chg": 0.33,
+   "close": 18.17,
+   "chg": -0.82,
    "high252": 25.61,
    "low252": 17.18,
-   "pos_in_52w": 13.5,
-   "atr": 0.448,
-   "ma20": 18.339,
-   "ma60": 18.301,
-   "volume_ratio": 1.0,
+   "pos_in_52w": 11.7,
+   "atr": 0.438,
+   "ma20": 18.333,
+   "ma60": 18.287,
+   "volume_ratio": 1.06,
    "scores": {
-    "trend": 29.9,
+    "trend": 19.8,
     "longterm": 83.0,
-    "divergence": 60.0,
+    "divergence": 40.0,
     "fundamental": 90.0,
     "exit": null
    },
-   "score": 29.9,
+   "score": 19.8,
    "lscore": 83.0,
-   "dscore": 60.0,
+   "dscore": 40.0,
    "fscore": 90.0,
    "status": "弱势",
    "advice": "趋势走坏, 回避或仅保留底仓",
    "signals": [
-    "均线空头排列 0/15；MA20 上行 10/10",
-    "未突破20日高点19.28 0/15；RS强于沪深300 +1.2pct 10/15",
-    "量能不足(量比1.0) 0/15",
+    "均线空头排列 0/15；MA20 走平/下行 0/10",
+    "未突破20日高点19.28 0/15；RS强于沪深300 +0.0pct 10/15",
+    "量能不足(量比1.1) 0/15",
     "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期空头区 0/7",
-    "距52周高点25.61 -28%"
+    "距52周高点25.61 -29%"
    ],
    "dims": {
     "trend": {
      "structure": {
-      "score": 10.0,
-      "detail": "均线空头排列 0/15；MA20 上行 10/10"
+      "score": 0.0,
+      "detail": "均线空头排列 0/15；MA20 走平/下行 0/10"
      },
      "momentum": {
       "score": 10.0,
-      "detail": "未突破20日高点19.28 0/15；RS强于沪深300 +1.2pct 10/15"
+      "detail": "未突破20日高点19.28 0/15；RS强于沪深300 +0.0pct 10/15"
      },
      "volume": {
-      "score": 5.0,
-      "detail": "量能不足(量比1.0) 0/15"
+      "score": 5.3,
+      "detail": "量能不足(量比1.1) 0/15"
      },
      "filter": {
       "score": 0.0,
       "detail": "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期空头区 0/7"
      },
      "position": {
-      "score": 4.9,
-      "detail": "距52周高点25.61 -28%"
+      "score": 4.5,
+      "detail": "距52周高点25.61 -29%"
      }
     },
     "longterm": {
      "valuation": {
       "score": 30.0,
-      "detail": "PE/价格分位14%(窗口252日) → 30分"
+      "detail": "PE/价格分位11%(窗口252日) → 30分"
      },
      "cushion": {
       "score": 20.0,
-      "detail": "距52周低点17.18 +6.6% → 20分"
+      "detail": "距52周低点17.18 +5.8% → 20分"
      },
      "weekly": {
       "score": 8.0,
@@ -5524,8 +5525,8 @@
       "detail": "周线强力系统 红 → 0分"
      },
      "d_impulse": {
-      "score": 20.0,
-      "detail": "日线强力系统 蓝 → 20分"
+      "score": 0.0,
+      "detail": "日线强力系统 红 → 0分"
      },
      "price_value": {
       "score": 20.0,
@@ -5559,11 +5560,11 @@
      },
      "pe": {
       "score": 5.0,
-      "detail": "PE(TTM)19.21 → PE 15–30 +5"
+      "detail": "PE(TTM)19.3 → PE 15–30 +5"
      },
      "pb": {
       "score": 0.0,
-      "detail": "PB2.79 → PB 1.5–8 +0"
+      "detail": "PB2.81 → PB 1.5–8 +0"
      }
     }
    },
@@ -5573,34 +5574,34 @@
    "code": "300124.SZ",
    "name": "汇川技术",
    "group": "周期",
-   "close": 54.3,
-   "chg": -0.89,
+   "close": 55.1,
+   "chg": 1.47,
    "high252": 83.291,
    "low252": 48.24,
-   "pos_in_52w": 17.3,
-   "atr": 1.76,
-   "ma20": 53.749,
-   "ma60": 53.15,
-   "volume_ratio": 1.02,
+   "pos_in_52w": 19.6,
+   "atr": 1.78,
+   "ma20": 53.844,
+   "ma60": 53.165,
+   "volume_ratio": 1.21,
    "scores": {
-    "trend": 33.2,
-    "longterm": 69.4,
-    "divergence": 10.0,
+    "trend": 36.9,
+    "longterm": 68.3,
+    "divergence": 30.0,
     "fundamental": 70.0,
     "exit": null
    },
-   "score": 33.2,
-   "lscore": 69.4,
-   "dscore": 10.0,
+   "score": 36.9,
+   "lscore": 68.3,
+   "dscore": 30.0,
    "fscore": 70.0,
-   "status": "弱势",
-   "advice": "趋势走坏, 回避或仅保留底仓",
+   "status": "观察",
+   "advice": "强度一般, 不急介入, 等确认信号",
    "signals": [
     "均线部分多头 8/15；MA20 上行 10/10",
-    "未突破20日高点57.12 0/15；RS强于沪深300 +3.4pct 10/15",
-    "量能不足(量比1.0) 0/15",
+    "未突破20日高点57.12 0/15；RS强于沪深300 +4.3pct 10/15",
+    "放量但未突破(量比1.2) 8/15",
     "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期空头区 0/7",
-    "距52周高点83.291 -35%"
+    "距52周高点83.291 -34%"
    ],
    "dims": {
     "trend": {
@@ -5610,29 +5611,29 @@
      },
      "momentum": {
       "score": 10.0,
-      "detail": "未突破20日高点57.12 0/15；RS强于沪深300 +3.4pct 10/15"
+      "detail": "未突破20日高点57.12 0/15；RS强于沪深300 +4.3pct 10/15"
      },
      "volume": {
-      "score": 5.1,
-      "detail": "量能不足(量比1.0) 0/15"
+      "score": 8.0,
+      "detail": "放量但未突破(量比1.2) 8/15"
      },
      "filter": {
       "score": 0.0,
       "detail": "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期空头区 0/7"
      },
      "position": {
-      "score": 0.1,
-      "detail": "距52周高点83.291 -35%"
+      "score": 0.9,
+      "detail": "距52周高点83.291 -34%"
      }
     },
     "longterm": {
      "valuation": {
       "score": 30.0,
-      "detail": "PE/价格分位15%(窗口252日) → 30分"
+      "detail": "PE/价格分位19%(窗口252日) → 30分"
      },
      "cushion": {
-      "score": 18.3,
-      "detail": "距52周低点48.24 +12.6% → 18.3分"
+      "score": 17.2,
+      "detail": "距52周低点48.24 +14.2% → 17.2分"
      },
      "weekly": {
       "score": 8.0,
@@ -5645,12 +5646,12 @@
     },
     "divergence": {
      "w_impulse": {
-      "score": 0.0,
-      "detail": "周线强力系统 蓝 → 0分"
+      "score": 10.0,
+      "detail": "周线强力系统 绿 → 10分"
      },
      "d_impulse": {
-      "score": 0.0,
-      "detail": "日线强力系统 蓝 → 0分"
+      "score": 10.0,
+      "detail": "日线强力系统 绿 → 10分"
      },
      "price_value": {
       "score": 0.0,
@@ -5684,11 +5685,11 @@
      },
      "pe": {
       "score": 5.0,
-      "detail": "PE(TTM)28.07 → PE 15–30 +5"
+      "detail": "PE(TTM)28.77 → PE 15–30 +5"
      },
      "pb": {
       "score": 0.0,
-      "detail": "PB3.86 → PB 1.5–8 +0"
+      "detail": "PB3.96 → PB 1.5–8 +0"
      }
     }
    },
@@ -5698,32 +5699,32 @@
    "code": "600036.SH",
    "name": "招商银行",
    "group": "价值",
-   "close": 42.47,
-   "chg": -0.21,
+   "close": 42.51,
+   "chg": 0.09,
    "high252": 44.16,
    "low252": 34.277,
-   "pos_in_52w": 82.9,
-   "atr": 0.759,
-   "ma20": 42.823,
-   "ma60": 42.284,
-   "volume_ratio": 0.87,
+   "pos_in_52w": 83.3,
+   "atr": 0.747,
+   "ma20": 42.801,
+   "ma60": 42.299,
+   "volume_ratio": 1.02,
    "scores": {
-    "trend": 36.3,
+    "trend": 32.1,
     "longterm": 45.5,
     "divergence": 20.0,
     "fundamental": 85.0,
     "exit": null
    },
-   "score": 36.3,
+   "score": 32.1,
    "lscore": 45.5,
    "dscore": 20.0,
    "fscore": 85.0,
-   "status": "观察",
-   "advice": "强度一般, 不急介入, 等确认信号",
+   "status": "弱势",
+   "advice": "趋势走坏, 回避或仅保留底仓",
    "signals": [
     "均线空头排列 0/15；MA20 走平/下行 0/10",
-    "未突破20日高点44.16 0/15；RS强于沪深300 +0.3pct 10/15",
-    "量能不足(量比0.9) 0/15",
+    "未突破20日高点44.16 0/15；RS弱于沪深300 -0.3pct 5/15",
+    "量能不足(量比1.0) 0/15",
     "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期多头区 7/7",
     "距52周高点44.16 -4%"
    ],
@@ -5734,12 +5735,12 @@
       "detail": "均线空头排列 0/15；MA20 走平/下行 0/10"
      },
      "momentum": {
-      "score": 10.0,
-      "detail": "未突破20日高点44.16 0/15；RS强于沪深300 +0.3pct 10/15"
+      "score": 5.0,
+      "detail": "未突破20日高点44.16 0/15；RS弱于沪深300 -0.3pct 5/15"
      },
      "volume": {
-      "score": 4.3,
-      "detail": "量能不足(量比0.9) 0/15"
+      "score": 5.1,
+      "detail": "量能不足(量比1.0) 0/15"
      },
      "filter": {
       "score": 7.0,
@@ -5753,11 +5754,11 @@
     "longterm": {
      "valuation": {
       "score": 2.0,
-      "detail": "PE/价格分位87%(窗口252日) → 2分"
+      "detail": "PE/价格分位88%(窗口252日) → 2分"
      },
      "cushion": {
       "score": 10.7,
-      "detail": "距52周低点34.277 +23.9% → 10.7分"
+      "detail": "距52周低点34.277 +24.0% → 10.7分"
      },
      "weekly": {
       "score": 20.0,
@@ -5809,7 +5810,7 @@
      },
      "pe": {
       "score": 10.0,
-      "detail": "PE(TTM)7.04 → PE≤15 +10"
+      "detail": "PE(TTM)7.01 → PE≤15 +10"
      },
      "pb": {
       "score": 5.0,
@@ -5823,66 +5824,66 @@
    "code": "688502.SH",
    "name": "茂莱光学",
    "group": "AI产业链",
-   "close": 501.83,
-   "chg": -3.28,
+   "close": 497.35,
+   "chg": -0.89,
    "high252": 709.49,
    "low252": 285.821,
-   "pos_in_52w": 51.0,
-   "atr": 47.779,
-   "ma20": 451.563,
-   "ma60": 403.935,
-   "volume_ratio": 0.96,
+   "pos_in_52w": 49.9,
+   "atr": 46.693,
+   "ma20": 455.922,
+   "ma60": 405.445,
+   "volume_ratio": 0.54,
    "scores": {
-    "trend": 56.1,
+    "trend": 46.5,
     "longterm": 26.1,
     "divergence": 10.0,
     "fundamental": 10.0,
     "exit": null
    },
-   "score": 56.1,
+   "score": 46.5,
    "lscore": 26.1,
    "dscore": 10.0,
    "fscore": 10.0,
-   "status": "转强",
-   "advice": "趋势转强, 可分批跟进, 守好止损",
+   "status": "观察",
+   "advice": "强度一般, 不急介入, 等确认信号",
    "signals": [
-    "均线多头排列 15/15；MA20 上行 10/10",
-    "未突破20日高点575 0/15；RS强于沪深300 +22.9pct 15/15",
-    "量能不足(量比1.0) 0/15",
+    "均线部分多头 8/15；MA20 上行 10/10",
+    "未突破20日高点575 0/15；RS强于沪深300 +21.9pct 15/15",
+    "量能不足(量比0.5) 0/15",
     "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期多头区 7/7",
-    "距52周高点709.49 -29%"
+    "距52周高点709.49 -30%"
    ],
    "dims": {
     "trend": {
      "structure": {
-      "score": 25.0,
-      "detail": "均线多头排列 15/15；MA20 上行 10/10"
+      "score": 18.0,
+      "detail": "均线部分多头 8/15；MA20 上行 10/10"
      },
      "momentum": {
       "score": 15.0,
-      "detail": "未突破20日高点575 0/15；RS强于沪深300 +22.9pct 15/15"
+      "detail": "未突破20日高点575 0/15；RS强于沪深300 +21.9pct 15/15"
      },
      "volume": {
-      "score": 4.8,
-      "detail": "量能不足(量比1.0) 0/15"
+      "score": 2.7,
+      "detail": "量能不足(量比0.5) 0/15"
      },
      "filter": {
       "score": 7.0,
       "detail": "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期多头区 7/7"
      },
      "position": {
-      "score": 4.3,
-      "detail": "距52周高点709.49 -29%"
+      "score": 3.8,
+      "detail": "距52周高点709.49 -30%"
      }
     },
     "longterm": {
      "valuation": {
       "score": 2.0,
-      "detail": "PE/价格分位85%(窗口252日) → 2分"
+      "detail": "PE/价格分位82%(窗口252日) → 2分"
      },
      "cushion": {
       "score": 0.0,
-      "detail": "距52周低点285.821 +75.6% → 0分"
+      "detail": "距52周低点285.821 +74.0% → 0分"
      },
      "weekly": {
       "score": 20.0,
@@ -5934,11 +5935,11 @@
      },
      "pe": {
       "score": -5.0,
-      "detail": "PE(TTM)2257.19 → PE>80 −5"
+      "detail": "PE(TTM)2300.44 → PE>80 −5"
      },
      "pb": {
       "score": -5.0,
-      "detail": "PB21.22 → PB>8 −5"
+      "detail": "PB21.62 → PB>8 −5"
      }
     }
    },
@@ -5948,34 +5949,34 @@
    "code": "603990.SH",
    "name": "麦迪科技",
    "group": "周期",
-   "close": 20.18,
-   "chg": 1.31,
+   "close": 20.83,
+   "chg": 3.22,
    "high252": 25.42,
    "low252": 13.74,
-   "pos_in_52w": 55.1,
-   "atr": 1.519,
-   "ma20": 20.296,
-   "ma60": 20.13,
-   "volume_ratio": 0.86,
+   "pos_in_52w": 60.7,
+   "atr": 1.505,
+   "ma20": 20.19,
+   "ma60": 20.143,
+   "volume_ratio": 0.87,
    "scores": {
-    "trend": 15.1,
+    "trend": 26.0,
     "longterm": 17.0,
-    "divergence": 30.0,
+    "divergence": 20.0,
     "fundamental": 25.0,
     "exit": null
    },
-   "score": 15.1,
+   "score": 26.0,
    "lscore": 17.0,
-   "dscore": 30.0,
+   "dscore": 20.0,
    "fscore": 25.0,
    "status": "弱势",
    "advice": "趋势走坏, 回避或仅保留底仓",
    "signals": [
     "均线空头排列 0/15；MA20 走平/下行 0/10",
-    "未突破20日高点25.22 0/15；RS弱于沪深300 -18.2pct 0/15",
+    "未突破20日高点23.33 0/15；RS弱于沪深300 -8.6pct 2/15",
     "量能不足(量比0.9) 0/15",
-    "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期空头区 0/7",
-    "距52周高点25.42 -21%"
+    "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期多头区 7/7",
+    "距52周高点25.42 -18%"
    ],
    "dims": {
     "trend": {
@@ -5984,30 +5985,30 @@
       "detail": "均线空头排列 0/15；MA20 走平/下行 0/10"
      },
      "momentum": {
-      "score": 0.0,
-      "detail": "未突破20日高点25.22 0/15；RS弱于沪深300 -18.2pct 0/15"
+      "score": 2.0,
+      "detail": "未突破20日高点23.33 0/15；RS弱于沪深300 -8.6pct 2/15"
      },
      "volume": {
       "score": 4.3,
       "detail": "量能不足(量比0.9) 0/15"
      },
      "filter": {
-      "score": 0.0,
-      "detail": "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期空头区 0/7"
+      "score": 7.0,
+      "detail": "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期多头区 7/7"
      },
      "position": {
-      "score": 10.8,
-      "detail": "距52周高点25.42 -21%"
+      "score": 12.7,
+      "detail": "距52周高点25.42 -18%"
      }
     },
     "longterm": {
      "valuation": {
       "score": 5.0,
-      "detail": "PE/价格分位70%(窗口252日) → 5分"
+      "detail": "PE/价格分位77%(窗口252日) → 5分"
      },
      "cushion": {
       "score": 0.0,
-      "detail": "距52周低点13.74 +46.9% → 0分"
+      "detail": "距52周低点13.74 +51.6% → 0分"
      },
      "weekly": {
       "score": 12.0,
@@ -6028,8 +6029,8 @@
       "detail": "日线强力系统 绿 → 10分"
      },
      "price_value": {
-      "score": 10.0,
-      "detail": "价格处于EMA13~26区间内 10分"
+      "score": 0.0,
+      "detail": "价格高于EMA13~26区间 0分"
      },
      "false_break": {
       "score": 0.0,
@@ -6059,11 +6060,11 @@
      },
      "pe": {
       "score": -5.0,
-      "detail": "PE(TTM)541.46 → PE>80 −5"
+      "detail": "PE(TTM)567.05 → PE>80 −5"
      },
      "pb": {
       "score": 0.0,
-      "detail": "PB7.22 → PB 1.5–8 +0"
+      "detail": "PB7.56 → PB 1.5–8 +0"
      }
     }
    },
@@ -6073,34 +6074,34 @@
    "code": "561980.SH",
    "name": "半导体设备ETF",
    "group": "AI产业链",
-   "close": 0.59,
-   "chg": 1.89,
+   "close": 0.57,
+   "chg": -3.55,
    "high252": 0.98,
    "low252": 0.365,
-   "pos_in_52w": 36.9,
+   "pos_in_52w": 33.5,
    "atr": 0.033,
-   "ma20": 0.539,
-   "ma60": 0.564,
-   "volume_ratio": 1.83,
+   "ma20": 0.542,
+   "ma60": 0.563,
+   "volume_ratio": 0.95,
    "scores": {
-    "trend": 55.0,
+    "trend": 44.8,
     "longterm": 32.0,
     "divergence": 10.0,
     "fundamental": 50.0,
     "exit": null
    },
-   "score": 55.0,
+   "score": 44.8,
    "lscore": 32.0,
    "dscore": 10.0,
    "fscore": 50.0,
-   "status": "转强",
-   "advice": "趋势转强, 可分批跟进, 守好止损",
+   "status": "观察",
+   "advice": "强度一般, 不急介入, 等确认信号",
    "signals": [
     "均线多头排列 15/15；MA20 上行 10/10",
-    "未突破20日高点0.639 0/15；RS强于沪深300 +11.5pct 15/15",
-    "突破放量(量比1.8) 15/15",
+    "未突破20日高点0.639 0/15；RS强于沪深300 +9.0pct 15/15",
+    "量能不足(量比0.9) 0/15",
     "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期空头区 0/7",
-    "距52周高点0.98 -40%"
+    "距52周高点0.98 -42%"
    ],
    "dims": {
     "trend": {
@@ -6110,11 +6111,11 @@
      },
      "momentum": {
       "score": 15.0,
-      "detail": "未突破20日高点0.639 0/15；RS强于沪深300 +11.5pct 15/15"
+      "detail": "未突破20日高点0.639 0/15；RS强于沪深300 +9.0pct 15/15"
      },
      "volume": {
-      "score": 15.0,
-      "detail": "突破放量(量比1.8) 15/15"
+      "score": 4.8,
+      "detail": "量能不足(量比0.9) 0/15"
      },
      "filter": {
       "score": 0.0,
@@ -6122,17 +6123,17 @@
      },
      "position": {
       "score": 0.0,
-      "detail": "距52周高点0.98 -40%"
+      "detail": "距52周高点0.98 -42%"
      }
     },
     "longterm": {
      "valuation": {
       "score": 12.0,
-      "detail": "价格分位60%(窗口252日) → 12分"
+      "detail": "价格分位54%(窗口252日) → 12分"
      },
      "cushion": {
       "score": 0.0,
-      "detail": "距52周低点0.365 +62.2% → 0分"
+      "detail": "距52周低点0.365 +56.4% → 0分"
      },
      "weekly": {
       "score": 12.0,
@@ -6199,30 +6200,30 @@
    "name": "东方电气",
    "group": "价值",
    "close": 20.52,
-   "chg": 0.59,
+   "chg": 0.0,
    "high252": 44.85,
    "low252": 19.11,
    "pos_in_52w": 5.5,
-   "atr": 0.67,
-   "ma20": 20.567,
-   "ma60": 22.207,
-   "volume_ratio": 0.92,
+   "atr": 0.655,
+   "ma20": 20.518,
+   "ma60": 22.122,
+   "volume_ratio": 0.86,
    "scores": {
-    "trend": 6.6,
+    "trend": 9.3,
     "longterm": 65.4,
     "divergence": 30.0,
-    "fundamental": 85.0,
+    "fundamental": 75.0,
     "exit": null
    },
-   "score": 6.6,
+   "score": 9.3,
    "lscore": 65.4,
    "dscore": 30.0,
-   "fscore": 85.0,
+   "fscore": 75.0,
    "status": "弱势",
    "advice": "趋势走坏, 回避或仅保留底仓",
    "signals": [
     "均线空头排列 0/15；MA20 走平/下行 0/10",
-    "未突破20日高点22.24 0/15；RS弱于沪深300 -5.9pct 2/15",
+    "未突破20日高点21.5 0/15；RS弱于沪深300 -3.9pct 5/15",
     "量能不足(量比0.9) 0/15",
     "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期空头区 0/7",
     "距52周高点44.85 -54%"
@@ -6234,11 +6235,11 @@
       "detail": "均线空头排列 0/15；MA20 走平/下行 0/10"
      },
      "momentum": {
-      "score": 2.0,
-      "detail": "未突破20日高点22.24 0/15；RS弱于沪深300 -5.9pct 2/15"
+      "score": 5.0,
+      "detail": "未突破20日高点21.5 0/15；RS弱于沪深300 -3.9pct 5/15"
      },
      "volume": {
-      "score": 4.6,
+      "score": 4.3,
       "detail": "量能不足(量比0.9) 0/15"
      },
      "filter": {
@@ -6308,12 +6309,12 @@
       "detail": "归母YoY+42.1% → 归母YoY≥30% +10"
      },
      "pe": {
-      "score": 10.0,
-      "detail": "PE(TTM)14.94 → PE≤15 +10"
+      "score": 5.0,
+      "detail": "PE(TTM)15.09 → PE 15–30 +5"
      },
      "pb": {
-      "score": 5.0,
-      "detail": "PB1.49 → PB<1.5 +5"
+      "score": 0.0,
+      "detail": "PB1.51 → PB 1.5–8 +0"
      }
     }
    },
@@ -6323,23 +6324,23 @@
    "code": "06082.HK",
    "name": "壁仞科技",
    "group": "AI产业链",
-   "close": 18.27,
-   "chg": 2.99,
+   "close": 18.37,
+   "chg": 0.55,
    "high252": 70.75,
    "low252": 12.91,
-   "pos_in_52w": 9.3,
-   "atr": 2.208,
-   "ma20": 18.39,
-   "ma60": 25.251,
-   "volume_ratio": 1.25,
+   "pos_in_52w": 9.4,
+   "atr": 2.169,
+   "ma20": 18.259,
+   "ma60": 25.009,
+   "volume_ratio": 0.98,
    "scores": {
-    "trend": 8.0,
+    "trend": 4.9,
     "longterm": 46.7,
     "divergence": 30.0,
     "fundamental": 50.0,
     "exit": null
    },
-   "score": 8.0,
+   "score": 4.9,
    "lscore": 46.7,
    "dscore": 30.0,
    "fscore": 50.0,
@@ -6347,8 +6348,8 @@
    "advice": "趋势走坏, 回避或仅保留底仓",
    "signals": [
     "均线空头排列 0/15；MA20 走平/下行 0/10",
-    "未突破20日高点24.9 0/15；RS弱于沪深300 -18.1pct 0/15",
-    "放量但未突破(量比1.2) 8/15",
+    "未突破20日高点23.28 0/15；RS弱于沪深300 -11.8pct 0/15",
+    "量能不足(量比1.0) 0/15",
     "沪深300空头(大盘滤网不通过) 0/8；股价处于长周期空头区 0/7",
     "距52周高点70.75 -74%"
    ],
@@ -6360,11 +6361,11 @@
      },
      "momentum": {
       "score": 0.0,
-      "detail": "未突破20日高点24.9 0/15；RS弱于沪深300 -18.1pct 0/15"
+      "detail": "未突破20日高点23.28 0/15；RS弱于沪深300 -11.8pct 0/15"
      },
      "volume": {
-      "score": 8.0,
-      "detail": "放量但未突破(量比1.2) 8/15"
+      "score": 4.9,
+      "detail": "量能不足(量比1.0) 0/15"
      },
      "filter": {
       "score": 0.0,
@@ -6378,11 +6379,11 @@
     "longterm": {
      "valuation": {
       "score": 35.0,
-      "detail": "价格分位4%(窗口252日) → 35分"
+      "detail": "价格分位5%(窗口252日) → 35分"
      },
      "cushion": {
       "score": 0.0,
-      "detail": "距52周低点12.91 +41.5% → 0分"
+      "detail": "距52周低点12.91 +42.3% → 0分"
      },
      "weekly": {
       "score": 0.0,
@@ -7990,7 +7991,8 @@
    "2026-12-07",
    "2026-12-08",
    "2026-12-09",
-   "2026-12-10"
+   "2026-12-10",
+   "2026-12-11"
   ],
   "timing": [
    52.7,
@@ -8107,7 +8109,8 @@
    30.4,
    40.3,
    36.8,
-   41.7
+   41.7,
+   37.9
   ],
   "series": {
    "00700.HK": [
@@ -8220,6 +8223,7 @@
     72.4,
     72.4,
     72.4,
+    71.5,
     71.5,
     71.5,
     71.5,
@@ -8342,6 +8346,7 @@
     70.7,
     70.7,
     69.5,
+    69.5,
     69.5
    ],
    "002558.SZ": [
@@ -8459,7 +8464,8 @@
     76.3,
     76.3,
     76.3,
-    75.1
+    75.1,
+    75.2
    ],
    "516010.SH": [
     null,
@@ -8570,6 +8576,7 @@
     70.7,
     70.7,
     70.2,
+    70.7,
     70.7,
     70.7,
     70.7,
@@ -8693,7 +8700,8 @@
     43.4,
     51.4,
     46.2,
-    47.9
+    47.9,
+    47.2
    ],
    "600941.SH": [
     63.6,
@@ -8810,7 +8818,8 @@
     35.9,
     36.1,
     35.6,
-    41.7
+    41.7,
+    41.2
    ],
    "601899.SH": [
     null,
@@ -8927,7 +8936,8 @@
     77.2,
     77.1,
     77.2,
-    76.3
+    76.3,
+    77.2
    ],
    "563020.SH": [
     null,
@@ -9044,7 +9054,8 @@
     53.9,
     54.3,
     54.5,
-    54.3
+    54.3,
+    54.0
    ],
    "159781.SZ": [
     null,
@@ -9161,7 +9172,8 @@
     70.7,
     69.7,
     70.1,
-    69.2
+    69.2,
+    70.7
    ]
   },
   "names": {
